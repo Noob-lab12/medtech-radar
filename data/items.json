@@ -228,18 +228,6 @@
    "published": "2026-06-11T13:04:59.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
-  "dg-sante::https://health.ec.europa.eu/latest-updates/first-four-modules-eudamed-became-mandatory-28-may-2026-2026-06-01_en": {
-   "id": "dg-sante::https://health.ec.europa.eu/latest-updates/first-four-modules-eudamed-became-mandatory-28-may-2026-2026-06-01_en",
-   "source": "dg-sante",
-   "sourceName": "EU-Kommission – DG SANTE Newsroom",
-   "category": "EU",
-   "lang": "en",
-   "title": "Medical devices",
-   "link": "https://health.ec.europa.eu/latest-updates/first-four-modules-eudamed-became-mandatory-28-may-2026-2026-06-01_en",
-   "summary": "The first four modules of EUDAMED became mandatory since 28 May 2026",
-   "published": "2026-06-01T15:40:11.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
   "team-nb::https://www.team-nb.org/team-nb-2nd-eu-regulations-discussion-day-2026-november-6th/": {
    "id": "team-nb::https://www.team-nb.org/team-nb-2nd-eu-regulations-discussion-day-2026-november-6th/",
    "source": "team-nb",
@@ -538,42 +526,6 @@
    "link": "https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/nirogacestat-ogsiveo-arzt.html",
    "summary": "Nirogacestat - Ogsiveo - Information für Ärzte",
    "published": "2026-06-15T12:31:00.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
-  "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/pegcetacoplan-aspaveli-patienten.html": {
-   "id": "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/pegcetacoplan-aspaveli-patienten.html",
-   "source": "bfarm-pharmakovigilanz",
-   "sourceName": "BfArM – Pharmakovigilanz",
-   "category": "Deutschland",
-   "lang": "de",
-   "title": "Leitfaden Patient",
-   "link": "https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/pegcetacoplan-aspaveli-patienten.html",
-   "summary": "Pegcetacoplan - Aspaveli® - Information für Patienten",
-   "published": "2026-06-02T11:36:00.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
-  "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/a-f/clascoteron-winlevi-aerzte.html": {
-   "id": "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/a-f/clascoteron-winlevi-aerzte.html",
-   "source": "bfarm-pharmakovigilanz",
-   "sourceName": "BfArM – Pharmakovigilanz",
-   "category": "Deutschland",
-   "lang": "de",
-   "title": "Checkliste",
-   "link": "https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/a-f/clascoteron-winlevi-aerzte.html",
-   "summary": "Clascoteron - Winlevi® - Information für Ärzte",
-   "published": "2026-06-01T09:34:00.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
-  "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/a-f/clascoteron-winlevi-patienten.html": {
-   "id": "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/a-f/clascoteron-winlevi-patienten.html",
-   "source": "bfarm-pharmakovigilanz",
-   "sourceName": "BfArM – Pharmakovigilanz",
-   "category": "Deutschland",
-   "lang": "de",
-   "title": "Patientenkarte",
-   "link": "https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/a-f/clascoteron-winlevi-patienten.html",
-   "summary": "Clascoteron - Winlevi® - Information für Patienten",
-   "published": "2026-06-01T09:34:00.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
   "johner-blog::https://www.johner-institut.de/blog/regulatory-affairs/regulatorische-anforderungen-an-medizinprodukte-mit-machine-learning/": {
@@ -9629,209 +9581,265 @@
    "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
    "published": "2026-11-27T14:06:56.600Z",
    "firstSeen": "2026-11-27T14:06:56.600Z"
+  },
+  "ec-medical-devices::https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en": {
+   "id": "ec-medical-devices::https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en",
+   "source": "ec-medical-devices",
+   "title": "New guidance document MDCG 2026-7 on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)",
+   "link": "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en",
+   "summary": "New guidance document MDCG 2026-7 on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)",
+   "published": "2026-11-25T23:00:00.000Z",
+   "firstSeen": "2026-11-29T13:39:15.717Z"
+  },
+  "mdcg-guidance-watch::https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en": {
+   "id": "mdcg-guidance-watch::https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en",
+   "source": "mdcg-guidance-watch",
+   "title": "New guidance document MDCG 2026-7 on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)",
+   "link": "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en",
+   "summary": "Neu verlinkt auf: MDCG-Guidance-Seite (Überwachung)",
+   "published": "2026-11-29T13:39:15.717Z",
+   "firstSeen": "2026-11-29T13:39:15.717Z"
+  },
+  "din-medizinprodukte-watch::change::19m86v5": {
+   "id": "din-medizinprodukte-watch::change::19m86v5",
+   "source": "din-medizinprodukte-watch",
+   "title": "Seiteninhalt geändert: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "link": "https://www.dinmedia.de/de/fachgebiete/medizinprodukte/search/1056424!search-fg?state=H4sIAAAAAAAAAF2RyW6DMBBA_8VnDgGSKOWWKlKVS4Sa3KoeBjMBF2PT8bgSjfLvRUpY3ON7s2iWm5DQsaxBZMZrHYkrSGQnsts9ElDYYzkGwPyiqpBOQ6oQM7_7glQTujMDexe6C1KrzNN5V0GBhyGrHftLT4SGDwRXHl1p5Z4W1JxoAZe-wwl7Y6DF-B8nC_4BHYc4RWvFLkfKoRoaxqtIKPmcXrdFdfbFF0p-I-u7scJK6TtgZQ3oIPDtkfpHLXmNDqfxHQLJ-tXapgVqQns0IZ8sY2guivWs7HwVx77scyBo3aiYoMRgqkePPSHMDx12zIFrkX2IAj3XWalMEme77Uu6227WwwJLnaw3ySpJ41R8RqIjW3rJ8wPuf_tdR39IAgAA&hitsPerPage=50&sort=AUSGABE%20desc",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-11-29T13:39:15.717Z",
+   "firstSeen": "2026-11-29T13:39:15.717Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/11/30/2026-24214/medical-devices-radiology-devices-classification-of-the-post-ablation-tissue-response-prediction": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/11/30/2026-24214/medical-devices-radiology-devices-classification-of-the-post-ablation-tissue-response-prediction",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Radiology Devices; Classification of the Post-Ablation Tissue Response Prediction Software",
+   "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24214/medical-devices-radiology-devices-classification-of-the-post-ablation-tissue-response-prediction",
+   "summary": "The Food and Drug Administration (FDA) is classifying the post-ablation tissue response prediction software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the post-ablation tissue response prediction software. We are taking this action because we have determined that c",
+   "published": "2026-11-30",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-11-29T13:39:15.717Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/11/30/2026-24213/medical-devices-gastroenterology-urology-devices-classification-of-the-gastrointestinal-capsule": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/11/30/2026-24213/medical-devices-gastroenterology-urology-devices-classification-of-the-gastrointestinal-capsule",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Gastroenterology-Urology Devices; Classification of the Gastrointestinal Capsule Endoscopy Analysis Software Device",
+   "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24213/medical-devices-gastroenterology-urology-devices-classification-of-the-gastrointestinal-capsule",
+   "summary": "The Food and Drug Administration (FDA) is classifying the gastrointestinal capsule endoscopy analysis software device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the gastrointestinal capsule endoscopy analysis software device. We are taking this action because we ha",
+   "published": "2026-11-30",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-11-29T13:39:15.717Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/11/30/2026-24169/agency-information-collection-activities-proposed-collection-current-good-manufacturing-practice-and": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/11/30/2026-24169/agency-information-collection-activities-proposed-collection-current-good-manufacturing-practice-and",
+   "source": "federal-register-fda",
+   "title": "Agency Information Collection Activities; Proposed Collection; Current Good Manufacturing Practice and Related Regulations for Blood and Blood Components; Requirements for Donation Testing, Donor Notifications, and “Lookback”",
+   "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24169/agency-information-collection-activities-proposed-collection-current-good-manufacturing-practice-and",
+   "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection ",
+   "published": "2026-11-30",
+   "firstSeen": "2026-11-29T13:39:15.717Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
-   "lastNew": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
+   "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-27T14:06:56.600Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 7
   },
   "team-nb": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-26T14:08:52.492Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-25T14:45:03.002Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
-   "lastError": "read ECONNRESET",
+   "lastError": null,
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": null,
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
-   "lastNew": "2026-11-26T14:08:52.492Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
+   "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-17T13:42:31.231Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
    "fetched": 8
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "read ECONNRESET",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-26T14:08:52.492Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-24T15:03:57.146Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-26T14:08:52.492Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-06T12:19:21.780Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-27T14:06:56.600Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-26T14:08:52.492Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
-   "lastNew": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
+   "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
-   "fetched": 235
+   "fetched": 236
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
    "lastNew": "2026-11-26T14:08:52.492Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-11-27T14:06:56.600Z",
-   "lastOk": "2026-11-27T14:06:56.600Z",
-   "lastNew": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-11-29T13:39:15.717Z",
+   "lastOk": "2026-11-29T13:39:15.717Z",
+   "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 62
   }
@@ -10048,6 +10056,7 @@
     "https://www.ema.europa.eu/en/human-regulatory/overview/medical-devices": "European Medicines Agency (EMA) Guidance",
     "https://health.ec.europa.eu/document/download/831f9b60-88de-4197-858f-d001c5b0cc26_en?filename=mdcg_scheer_o_064.pdf": "SCHEER guidelines",
     "https://health.ec.europa.eu/document/download/c294046e-b9e5-428a-a837-3620a5a1c27a_en?filename=md_mdcg_camd_mdr_en.pdf": "CAMD FAQ",
+    "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en": "New guidance document MDCG 2026-7 on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)",
     "https://ec.europa.eu/newsroom/sante/newsletter-archives/81425": "Watch it back! Webinar on pilot coordinated assessment for medical devices",
     "https://ec.europa.eu/newsroom/sante/newsletter-archives/81351": "EU-Singapore: Working arrangement signed for greater collaboration on public health",
     "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-6-guidance-clinical-evidence-orphan-ivds-2026-11-03_en": "New guidance document MDCG 2026-6 on Guidance on clinical evidence for orphan IVDs",
@@ -10375,7 +10384,7 @@
     "https://www.dinmedia.de/de/norm-entwurf/26-30499701-dc/407356852": "26/30499701 DC:2026-10-05 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/26-30545370-dc/407360451": "26/30545370 DC:2026-10-02 - Entwurf"
    },
-   "textHash": "14yemzu"
+   "textHash": "19m86v5"
   }
  }
 }
