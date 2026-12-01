@@ -1524,33 +1524,6 @@
    "published": "2026-07-02T13:33:50.000Z",
    "firstSeen": "2026-07-19T15:27:10.268Z"
   },
-  "medtech-europe::https://www.medtecheurope.org/2026/06/04/eudamed-reaches-a-major-milestone-mandatory-use-of-the-first-four-modules-begins/": {
-   "id": "medtech-europe::https://www.medtecheurope.org/2026/06/04/eudamed-reaches-a-major-milestone-mandatory-use-of-the-first-four-modules-begins/",
-   "source": "medtech-europe",
-   "title": "EUDAMED reaches a major milestone: mandatory use of the first four modules begins",
-   "link": "https://www.medtecheurope.org/2026/06/04/eudamed-reaches-a-major-milestone-mandatory-use-of-the-first-four-modules-begins/",
-   "summary": "28 May 2026 marks a major step forward in the EU’s regulatory framework for medical devices and in vitro diagnostic medical devices. From this date, the first four modules of EUDAMED, the European Database on Medical Devices, become mandatory for use, moving from voluntary to a legally required part of the implementation of the Medical […] The post EUDAMED reaches a major milestone: mandatory use ",
-   "published": "2026-06-04T09:28:47.000Z",
-   "firstSeen": "2026-07-19T15:27:10.268Z"
-  },
-  "medtech-europe::https://www.medtecheurope.org/2026/06/04/medtech-europe-in-the-headlines-in-may-2026/": {
-   "id": "medtech-europe::https://www.medtecheurope.org/2026/06/04/medtech-europe-in-the-headlines-in-may-2026/",
-   "source": "medtech-europe",
-   "title": "MedTech Europe in the headlines in May 2026",
-   "link": "https://www.medtecheurope.org/2026/06/04/medtech-europe-in-the-headlines-in-may-2026/",
-   "summary": "Could do better: MedTech Europe supports MDR/IVDR revision plan but wants more MedTech Europe published on 5 May 2026 its detailed position on the European Commission’s proposed revision of the Medical Devices Regulation (MDR) and In Vitro Diagnostics Regulation (IVDR), supporting the overall direction of the reform while calling for targeted changes to translate the framework into […] The post Me",
-   "published": "2026-06-04T09:26:55.000Z",
-   "firstSeen": "2026-07-19T15:27:10.268Z"
-  },
-  "medtech-europe::https://www.medtecheurope.org/2026/06/04/medtech-europe-reaction-to-the-provisional-agreement-on-the-digital-omnibus-on-ai/": {
-   "id": "medtech-europe::https://www.medtecheurope.org/2026/06/04/medtech-europe-reaction-to-the-provisional-agreement-on-the-digital-omnibus-on-ai/",
-   "source": "medtech-europe",
-   "title": "MedTech Europe reaction to the provisional agreement on the Digital Omnibus on AI",
-   "link": "https://www.medtecheurope.org/2026/06/04/medtech-europe-reaction-to-the-provisional-agreement-on-the-digital-omnibus-on-ai/",
-   "summary": "After months of discussions and engagement among stakeholders, the Digital Omnibus on AI should finally soon come to an end. The Digital Omnibus Package, presented by the European Commission on 19 November, was inscribed into the broader Union effort to streamline its rules on Artificial Intelligence (AI), cybersecurity, and data. From the very beginning, MedTech […] The post MedTech Europe reacti",
-   "published": "2026-06-04T09:25:19.000Z",
-   "firstSeen": "2026-07-19T15:27:10.268Z"
-  },
   "eu-ai-office::https://research-innovation-community.ec.europa.eu/events/4HBxLk2CjtGDNOtgoHmlsH/overview": {
    "id": "eu-ai-office::https://research-innovation-community.ec.europa.eu/events/4HBxLk2CjtGDNOtgoHmlsH/overview",
    "source": "eu-ai-office",
@@ -9664,211 +9637,355 @@
    "summary": "The proposed levies, ranging from 15% to 35%, target goods from China, the European Union and 12 other partners following a Section 301 probe earlier this year.",
    "published": "2026-11-30T14:32:00.000Z",
    "firstSeen": "2026-11-30T15:56:03.666Z"
+  },
+  "medtech-europe::https://www.medtecheurope.org/2026/11/15/register-now-for-the-8th-european-value-based-procurement-conference/": {
+   "id": "medtech-europe::https://www.medtecheurope.org/2026/11/15/register-now-for-the-8th-european-value-based-procurement-conference/",
+   "source": "medtech-europe",
+   "title": "Register now for the 8th European Value-Based Procurement Conference",
+   "link": "https://www.medtecheurope.org/2026/11/15/register-now-for-the-8th-european-value-based-procurement-conference/",
+   "summary": "Registrations are now open for the 8th edition of the European Value-Based Procurement Conference, “The Value Revolution – Transforming Healthcare Through Procurement”, which will be held on 27 January 2027 at MIX, Brussels. The event brings together high-level speakers to explore how Value-Based Procurement addresses key challenges in the provider-supplier relationship, leading to better health o",
+   "published": "2026-11-15T12:29:59.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/969038": {
+   "id": "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/969038",
+   "source": "eu-ai-office",
+   "title": "United Kingdom: BT and EE boost London 5G network performance with artificial intelligence-powered software upgrade",
+   "link": "https://ec.europa.eu/newsroom/dae/redirection/item/969038",
+   "summary": "BT's EE network has deployed an AI-native scheduling technology developed with Ericsson across London, lifting average download speeds by 26% without any new hardware.",
+   "published": "2026-11-26T11:17:00.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-dis-8871-2/408868518": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-dis-8871-2/408868518",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO/DIS 8871-2:2026-11 - Entwurf",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/iso-dis-8871-2/408868518",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-01T22:56:30.560Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-11040-5/408868996": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-11040-5/408868996",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO/FDIS 11040-5:2026-11 - Entwurf",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-11040-5/408868996",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-01T22:56:30.560Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-dis-15223-2/408868719": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-dis-15223-2/408868719",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO/DIS 15223-2:2026-11 - Entwurf",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/iso-dis-15223-2/408868719",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-01T22:56:30.560Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/fda-warns-three-drugmakers-for-gmp-issues-device-firm-for-marketing-unapproved-device.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/fda-warns-three-drugmakers-for-gmp-issues-device-firm-for-marketing-unapproved-device.html",
+   "source": "raps-regulatory-focus",
+   "title": "FDA warns three drugmakers for GMP issues, device firm for marketing unapproved device",
+   "link": "https://www.raps.org/resource/fda-warns-three-drugmakers-for-gmp-issues-device-firm-for-marketing-unapproved-device.html",
+   "summary": "01 Dec 2026 FDA warns three drugmakers for GMP issues, device firm for marketing unapproved device The US Food and Drug Administration (FDA) has handed three drugmakers based in China, India, and the US warning letters for current good manufacturing practices (CGMP) violations, including failing to conduct proper testing, keep records, and take corrective actions. The agency also warned a Texas-ba",
+   "published": "2026-12-01T12:00:00.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/sara-brenner-to-return-as-acting-fda-commissioner.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/sara-brenner-to-return-as-acting-fda-commissioner.html",
+   "source": "raps-regulatory-focus",
+   "title": "Sara Brenner to return as acting FDA Commissioner",
+   "link": "https://www.raps.org/resource/sara-brenner-to-return-as-acting-fda-commissioner.html",
+   "summary": "01 Dec 2026 Sara Brenner to return as acting FDA Commissioner Sara Brenner will once again lead the US Food and Drug Administration (FDA) as its acting commissioner, Health and Human Services (HHS) Robert F. Kennedy announced on Monday, following the withdrawal of Heidi Overton’s nomination for FDA commissioner last month. Kennedy also announced that Jeffrey Vacirca will join the agency as Deputy ",
+   "published": "2026-12-01T12:00:00.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/mdcg-guidance-addresses-nb-assessments-of-technical-documentation-under-mdr.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/mdcg-guidance-addresses-nb-assessments-of-technical-documentation-under-mdr.html",
+   "source": "raps-regulatory-focus",
+   "title": "MDCG guidance addresses NB assessments of technical documentation under MDR",
+   "link": "https://www.raps.org/resource/mdcg-guidance-addresses-nb-assessments-of-technical-documentation-under-mdr.html",
+   "summary": "01 Dec 2026 MDCG guidance addresses NB assessments of technical documentation under MDR The European Commission’s Medical Device Coordination Group (MDCG) recently released guidance on the content of Technical Documentation Assessment Reports (TDARs) that must be prepared by notified bodies (NBs) to ensure that manufacturers comply with the Medical Device Regulations (MDR).",
+   "published": "2026-12-01T12:00:00.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/key-groups-ask-fda-for-limits-flexibility-in-robotic-surgery-device-guidance.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/key-groups-ask-fda-for-limits-flexibility-in-robotic-surgery-device-guidance.html",
+   "source": "raps-regulatory-focus",
+   "title": "Key groups ask FDA for limits, flexibility in robotic surgery device guidance",
+   "link": "https://www.raps.org/resource/key-groups-ask-fda-for-limits-flexibility-in-robotic-surgery-device-guidance.html",
+   "summary": "30 Nov 2026 Key groups ask FDA for limits, flexibility in robotic surgery device guidance Industry and patient groups want the US Food and Drug Administration (FDA) to update a recent draft guidance on robotically assisted surgical devices (RASD) to limit cybersecurity requirements, align with other agency guidance documents, and address questions on animal testing and simulation evaluation.",
+   "published": "2026-11-30T12:00:00.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/ich-adopts-q1-guideline-on-stability-testing.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/ich-adopts-q1-guideline-on-stability-testing.html",
+   "source": "raps-regulatory-focus",
+   "title": "ICH adopts Q1 guideline on stability testing",
+   "link": "https://www.raps.org/resource/ich-adopts-q1-guideline-on-stability-testing.html",
+   "summary": "30 Nov 2026 ICH adopts Q1 guideline on stability testing The International Council for Harmonization (ICH) has adopted its long-awaited Q1 guideline on stability testing. The final version, published 26 November 2026, includes several modifications to the draft issued in April 2025. The guideline can now be implemented by regulators.",
+   "published": "2026-11-30T12:00:00.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/labcorp-inks-deal-to-buy-select-assets-of-mako-medical/875947/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/labcorp-inks-deal-to-buy-select-assets-of-mako-medical/875947/",
+   "source": "medtech-dive",
+   "title": "Labcorp inks deal to buy select assets of Mako Medical",
+   "link": "https://www.medtechdive.com/news/labcorp-inks-deal-to-buy-select-assets-of-mako-medical/875947/",
+   "summary": "The deal positions Labcorp to combine Mako’s laboratory services and customer relationships with its national scale.",
+   "published": "2026-12-01T20:59:00.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/876015/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/876015/",
+   "source": "medtech-dive",
+   "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+   "link": "https://www.medtechdive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/876015/",
+   "summary": "The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term.",
+   "published": "2026-12-01T17:03:00.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/tandem-mobi-recall-now-associated-with-more-than-1200-injuries/875919/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/tandem-mobi-recall-now-associated-with-more-than-1200-injuries/875919/",
+   "source": "medtech-dive",
+   "title": "Tandem Mobi recall now associated with more than 1,200 injuries",
+   "link": "https://www.medtechdive.com/news/tandem-mobi-recall-now-associated-with-more-than-1200-injuries/875919/",
+   "summary": "Tandem is asking people to stop using certain models of its Mobi insulin pumps due to a risk of false occlusion alarms.",
+   "published": "2026-11-30T20:53:53.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/the-competition-for-insulin-patch-pumps-begins-next-year/875880/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/the-competition-for-insulin-patch-pumps-begins-next-year/875880/",
+   "source": "medtech-dive",
+   "title": "The competition for insulin patch pumps begins next year",
+   "link": "https://www.medtechdive.com/news/the-competition-for-insulin-patch-pumps-begins-next-year/875880/",
+   "summary": "Insulet has dominated the insulin patch pump market for decades, but rivals like MiniMed and Tandem Diabetes Care will launch competing devices next year.",
+   "published": "2026-11-30T16:42:20.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/jj-nets-fda-approval-for-speedier-pfa-treatment/875871/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/jj-nets-fda-approval-for-speedier-pfa-treatment/875871/",
+   "source": "medtech-dive",
+   "title": "J&J nets FDA approval for speedier PFA treatment",
+   "link": "https://www.medtechdive.com/news/jj-nets-fda-approval-for-speedier-pfa-treatment/875871/",
+   "summary": "Faster ablation with the Varipulse Pro platform translates to more precise and efficient procedures for AFib patients, J&J said.",
+   "published": "2026-11-30T16:01:10.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/icu-medical-removes-intubation-tubes-over-risk-linked-to-1-death/875831/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/icu-medical-removes-intubation-tubes-over-risk-linked-to-1-death/875831/",
+   "source": "medtech-dive",
+   "title": "ICU Medical removes intubation tubes over risk linked to 1 death",
+   "link": "https://www.medtechdive.com/news/icu-medical-removes-intubation-tubes-over-risk-linked-to-1-death/875831/",
+   "summary": "A manufacturing issue could make certain Portex tubes softer than expected, delaying intubation in neonates and young infants.",
+   "published": "2026-11-30T08:32:53.000Z",
+   "firstSeen": "2026-12-01T22:56:30.560Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-27T14:06:56.600Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 6
   },
   "team-nb": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-26T14:08:52.492Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
    "lastOk": "2026-11-30T15:56:03.666Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
-   "lastError": null,
+   "lastError": "read ECONNRESET",
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": null,
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-17T13:42:31.231Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
-   "fetched": 9
+   "fetched": 10
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
-   "lastError": "read ECONNRESET",
+   "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
-   "lastNew": "2026-11-26T14:08:52.492Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastNew": "2026-12-01T22:56:30.560Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-24T15:03:57.146Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
-   "lastNew": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastNew": "2026-12-01T22:56:30.560Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
-   "lastNew": "2026-11-06T12:19:21.780Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastNew": "2026-12-01T22:56:30.560Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
-   "lastNew": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastNew": "2026-12-01T22:56:30.560Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-26T14:08:52.492Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 236
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
    "lastNew": "2026-11-30T15:56:03.666Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-11-30T15:56:03.666Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
-   "lastNew": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastNew": "2026-12-01T22:56:30.560Z",
    "lastError": null,
-   "fetched": 62
+   "fetched": 52
   }
  },
  "watch": {
@@ -10357,20 +10474,10 @@
     "https://www.dinmedia.de/de/norm/din-en-iso-12487/403359906": "DIN EN ISO 12487:2027-01",
     "https://www.dinmedia.de/de/norm-entwurf/din-6868-165/406790180": "DIN 6868-165:2026-12 - Entwurf",
     "https://www.dinmedia.de/de/vornorm/din-ts-58194/402020552": "DIN/TS 58194:2026-12",
-    "https://www.dinmedia.de/de/vornorm/din-ts-58194/344010644": "DIN/TS 58194:2021-12",
-    "https://www.dinmedia.de/de/vornorm-entwurf/din-ts-58194/394693110": "DIN/TS 58194:2025-10",
     "https://www.dinmedia.de/de/norm/din-en-18167/402420919": "DIN EN 18167:2026-12",
-    "https://www.dinmedia.de/de/norm-entwurf/din-en-18167/388755466": "DIN EN 18167:2025-03",
     "https://www.dinmedia.de/de/norm/din-en-iec-60601-2-64/402562177": "DIN EN IEC 60601-2-64:2026-12; VDE 0750-2-64:2026-12",
-    "https://www.dinmedia.de/de/norm-entwurf/din-en-60601-2-64-a1/395712554": "DIN EN 60601-2-64/A1:2025-11; VDE 0750-2-64/A1:2025-11",
-    "https://www.dinmedia.de/de/norm/din-en-60601-2-64/278537783": "DIN EN 60601-2-64:2018-01; VDE 0750-2-64:2018-01",
     "https://www.dinmedia.de/de/norm/din-en-iso-10322/402424303": "DIN EN ISO 10322:2026-12",
-    "https://www.dinmedia.de/de/norm/din-en-iso-10322-1/239467711": "DIN EN ISO 10322-1:2016-10",
-    "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-10322/390033031": "DIN EN ISO 10322:2025-04",
-    "https://www.dinmedia.de/de/norm/din-en-iso-10322-2/240094379": "DIN EN ISO 10322-2:2016-08",
     "https://www.dinmedia.de/de/norm/din-en-iso-15747/402987705": "DIN EN ISO 15747:2026-12",
-    "https://www.dinmedia.de/de/norm/din-en-iso-15747/303972698": "DIN EN ISO 15747:2019-07",
-    "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-15747/391508460": "DIN EN ISO 15747:2025-06",
     "https://www.dinmedia.de/de/technische-regel-entwurf/vdi-5709/405532696": "VDI 5709:2026-12 - Entwurf",
     "https://www.dinmedia.de/de/norm/pd-iso-tr-22572/408589222": "PD ISO/TR 22572:2026-11-17",
     "https://www.dinmedia.de/de/norm-entwurf/26-30509414-dc/408589966": "26/30509414 DC:2026-11-09 - Entwurf",
@@ -10386,8 +10493,11 @@
     "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-26782/406858590": "DIN EN ISO 26782:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/iso-dis-7206-1/408394962": "ISO/DIS 7206-1:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm/iso-8536-5/408622044": "ISO 8536-5:2026-11",
+    "https://www.dinmedia.de/de/norm-entwurf/iso-dis-8871-2/408868518": "ISO/DIS 8871-2:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm/iso-10328/408061556": "ISO 10328:2026-11",
+    "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-11040-5/408868996": "ISO/FDIS 11040-5:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm/iso-11117-amd-1/408061846": "ISO 11117 AMD 1:2026-11",
+    "https://www.dinmedia.de/de/norm-entwurf/iso-dis-15223-2/408868719": "ISO/DIS 15223-2:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/technische-regel/iso-tr-22572/408622436": "ISO/TR 22572:2026-11",
     "https://www.dinmedia.de/de/vornorm/iso-ts-25198/408061904": "ISO/TS 25198:2026-11",
     "https://www.dinmedia.de/de/technische-regel-entwurf/iso-dtr-26167/408060800": "ISO/DTR 26167:2026-11 - Entwurf",
@@ -10406,12 +10516,9 @@
     "https://www.dinmedia.de/de/norm/oeve-oenorm-en-iso-20417/408165187": "OEVE/OENORM EN ISO 20417:2026-10-15",
     "https://www.dinmedia.de/de/norm-entwurf/ove-en-iec-60601-2-54/408168194": "OVE EN IEC 60601-2-54:2026-10-15 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/pr-nf-iso-7206-6/408222710": "PR NF ISO 7206-6:2026-10-14 - Entwurf",
-    "https://www.dinmedia.de/de/norm/bs-iso-5833/408588121": "BS ISO 5833:2026-10-12",
-    "https://www.dinmedia.de/de/norm-entwurf/26-30559690-dc/408593646": "26/30559690 DC:2026-10-09 - Entwurf",
-    "https://www.dinmedia.de/de/norm-entwurf/pr-nf-iso-16034-1/408223128": "PR NF ISO 16034-1:2026-10-07 - Entwurf",
-    "https://www.dinmedia.de/de/norm-entwurf/26-30499701-dc/407356852": "26/30499701 DC:2026-10-05 - Entwurf"
+    "https://www.dinmedia.de/de/norm/bs-iso-5833/408588121": "BS ISO 5833:2026-10-12"
    },
-   "textHash": "1f8w52e"
+   "textHash": "1hm9bv5"
   }
  }
 }
