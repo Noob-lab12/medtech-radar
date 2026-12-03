@@ -9781,209 +9781,283 @@
    "summary": "A manufacturing issue could make certain Portex tubes softer than expected, delaying intubation in neonates and young infants.",
    "published": "2026-11-30T08:32:53.000Z",
    "firstSeen": "2026-12-01T22:56:30.560Z"
+  },
+  "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/968671": {
+   "id": "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/968671",
+   "source": "eu-ai-office",
+   "title": "EU ban on AI ‘nudification' apps starts to apply",
+   "link": "https://ec.europa.eu/newsroom/dae/redirection/item/968671",
+   "summary": "Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material.",
+   "published": "2026-12-02T08:58:00.000Z",
+   "firstSeen": "2026-12-03T04:04:43.733Z"
+  },
+  "din-medizinprodukte-watch::change::1da1cfm": {
+   "id": "din-medizinprodukte-watch::change::1da1cfm",
+   "source": "din-medizinprodukte-watch",
+   "title": "Seiteninhalt geändert: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "link": "https://www.dinmedia.de/de/fachgebiete/medizinprodukte/search/1056424!search-fg?state=H4sIAAAAAAAAAF2RyW6DMBBA_8VnDgGSKOWWKlKVS4Sa3KoeBjMBF2PT8bgSjfLvRUpY3ON7s2iWm5DQsaxBZMZrHYkrSGQnsts9ElDYYzkGwPyiqpBOQ6oQM7_7glQTujMDexe6C1KrzNN5V0GBhyGrHftLT4SGDwRXHl1p5Z4W1JxoAZe-wwl7Y6DF-B8nC_4BHYc4RWvFLkfKoRoaxqtIKPmcXrdFdfbFF0p-I-u7scJK6TtgZQ3oIPDtkfpHLXmNDqfxHQLJ-tXapgVqQns0IZ8sY2guivWs7HwVx77scyBo3aiYoMRgqkePPSHMDx12zIFrkX2IAj3XWalMEme77Uu6227WwwJLnaw3ySpJ41R8RqIjW3rJ8wPuf_tdR39IAgAA&hitsPerPage=50&sort=AUSGABE%20desc",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-12-03T04:04:43.733Z",
+   "firstSeen": "2026-12-03T04:04:43.733Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use",
+   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
+   "summary": "The Food and Drug Administration (FDA) is classifying the temporary coil embolization assist device for peripheral vascular use into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the temporary coil embolization assist device for peripheral vascular use. We are taking this ",
+   "published": "2026-12-02",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-03T04:04:43.733Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density",
+   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+   "summary": "The Food and Drug Administration (FDA) is classifying the radiology software for opportunistic evaluation of low bone mineral density into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the radiology software for opportunistic evaluation of low bone mineral density. We are ",
+   "published": "2026-12-02",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-03T04:04:43.733Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/fda-hands-arcutis-an-untitled-letter-for-good-morning-america-segment-touting-zoryve.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/fda-hands-arcutis-an-untitled-letter-for-good-morning-america-segment-touting-zoryve.html",
+   "source": "raps-regulatory-focus",
+   "title": "FDA hands Arcutis an untitled letter for Good Morning America segment touting Zoryve",
+   "link": "https://www.raps.org/resource/fda-hands-arcutis-an-untitled-letter-for-good-morning-america-segment-touting-zoryve.html",
+   "summary": "02 Dec 2026 FDA hands Arcutis an untitled letter for Good Morning America segment touting Zoryve The US Food and Drug Administration has issued an untitled letter to Arcutis Biotherapeutics for a promotional segment on ABC's morning news show Good Morning America (GMA). During the segment, the company's spokesperson and Olympic athlete, Simone Biles, discussed her use of the drug Zoryve (roflumila",
+   "published": "2026-12-02T12:00:00.000Z",
+   "firstSeen": "2026-12-03T04:04:43.733Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876193/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876193/",
+   "source": "medtech-dive",
+   "title": "J&J invests $850M to expand manufacturing in California, Puerto Rico",
+   "link": "https://www.medtechdive.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876193/",
+   "summary": "The planned facilities are part of a broader commitment by Johnson & Johnson to spend $55 billion on manufacturing, research and development and technology in the U.S.",
+   "published": "2026-12-02T19:49:19.000Z",
+   "firstSeen": "2026-12-03T04:04:43.733Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/abbott-wins-fda-approval-for-next-generation-laa-occluder/876098/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/abbott-wins-fda-approval-for-next-generation-laa-occluder/876098/",
+   "source": "medtech-dive",
+   "title": "Abbott wins FDA approval for next-generation LAA occluder",
+   "link": "https://www.medtechdive.com/news/abbott-wins-fda-approval-for-next-generation-laa-occluder/876098/",
+   "summary": "A successor to Abbott’s Amplatzer Amulet, the device will compete with Boston Scientific’s Watchman for a market that has faced challenges in recent quarters.",
+   "published": "2026-12-02T07:52:04.000Z",
+   "firstSeen": "2026-12-03T04:04:43.733Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/medtronic-gains-fda-nod-for-renal-denervation-wrist-access/876069/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/medtronic-gains-fda-nod-for-renal-denervation-wrist-access/876069/",
+   "source": "medtech-dive",
+   "title": "Medtronic gains FDA nod for renal denervation wrist access",
+   "link": "https://www.medtechdive.com/news/medtronic-gains-fda-nod-for-renal-denervation-wrist-access/876069/",
+   "summary": "With more cardiology procedures using a radial artery approach, the Spyral+ catheter offers a new tool to support expansion of Medtronic’s blood pressure treatment.",
+   "published": "2026-12-01T20:58:05.000Z",
+   "firstSeen": "2026-12-03T04:04:43.733Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-27T14:06:56.600Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 6
   },
   "team-nb": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-26T14:08:52.492Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
-   "lastError": "read ECONNRESET",
+   "lastError": null,
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": null,
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
-   "lastNew": "2026-11-29T13:39:15.717Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-17T13:42:31.231Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
    "fetched": 10
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
-   "lastNew": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-24T15:03:57.146Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
-   "lastNew": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-12-01T22:56:30.560Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
-   "lastNew": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-26T14:08:52.492Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 236
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
    "lastNew": "2026-11-30T15:56:03.666Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-01T22:56:30.560Z",
-   "lastOk": "2026-12-01T22:56:30.560Z",
-   "lastNew": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 52
   }
@@ -10518,7 +10592,7 @@
     "https://www.dinmedia.de/de/norm-entwurf/pr-nf-iso-7206-6/408222710": "PR NF ISO 7206-6:2026-10-14 - Entwurf",
     "https://www.dinmedia.de/de/norm/bs-iso-5833/408588121": "BS ISO 5833:2026-10-12"
    },
-   "textHash": "1hm9bv5"
+   "textHash": "1da1cfm"
   }
  }
 }
