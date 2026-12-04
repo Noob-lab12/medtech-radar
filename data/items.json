@@ -9855,209 +9855,299 @@
    "summary": "With more cardiology procedures using a radial artery approach, the Spyral+ catheter offers a new tool to support expansion of Medtronic’s blood pressure treatment.",
    "published": "2026-12-01T20:58:05.000Z",
    "firstSeen": "2026-12-03T04:04:43.733Z"
+  },
+  "team-nb::https://www.team-nb.org/new-training-for-manufacturers-ivdr-performance-evaluation-clinical-evidence/": {
+   "id": "team-nb::https://www.team-nb.org/new-training-for-manufacturers-ivdr-performance-evaluation-clinical-evidence/",
+   "source": "team-nb",
+   "title": "New Training for Manufacturers : IVDR Performance Evaluation Clinical Evidence",
+   "link": "https://www.team-nb.org/new-training-for-manufacturers-ivdr-performance-evaluation-clinical-evidence/",
+   "summary": "TEAM-NB set up a new ½ day training for manufacturers dedicated to develop a robust IVDR performance evaluation and clinical evidence strategy. It is planned on March 23rd morning. More info available in the leaflet thanks to a click: Leaflet-IVDR-Performance-Evaluation-Clinical-Evidence-Manufacturers-Training-20270323 For registration, follow the link: Manufacturers Training L’article New Trainin",
+   "published": "2026-12-03T15:12:00.000Z",
+   "firstSeen": "2026-12-04T05:26:12.424Z"
+  },
+  "din-medizinprodukte-watch::change::1w2tcvx": {
+   "id": "din-medizinprodukte-watch::change::1w2tcvx",
+   "source": "din-medizinprodukte-watch",
+   "title": "Seiteninhalt geändert: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "link": "https://www.dinmedia.de/de/fachgebiete/medizinprodukte/search/1056424!search-fg?state=H4sIAAAAAAAAAF2RyW6DMBBA_8VnDgGSKOWWKlKVS4Sa3KoeBjMBF2PT8bgSjfLvRUpY3ON7s2iWm5DQsaxBZMZrHYkrSGQnsts9ElDYYzkGwPyiqpBOQ6oQM7_7glQTujMDexe6C1KrzNN5V0GBhyGrHftLT4SGDwRXHl1p5Z4W1JxoAZe-wwl7Y6DF-B8nC_4BHYc4RWvFLkfKoRoaxqtIKPmcXrdFdfbFF0p-I-u7scJK6TtgZQ3oIPDtkfpHLXmNDqfxHQLJ-tXapgVqQns0IZ8sY2guivWs7HwVx77scyBo3aiYoMRgqkePPSHMDx12zIFrkX2IAj3XWalMEme77Uu6227WwwJLnaw3ySpJ41R8RqIjW3rJ8wPuf_tdR39IAgAA&hitsPerPage=50&sort=AUSGABE%20desc",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-12-04T05:26:12.424Z",
+   "firstSeen": "2026-12-04T05:26:12.424Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/fda-seeks-feedback-on-rx-to-non-rx-switches-using-the-505-b-2-pathway.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/fda-seeks-feedback-on-rx-to-non-rx-switches-using-the-505-b-2-pathway.html",
+   "source": "raps-regulatory-focus",
+   "title": "FDA seeks feedback on Rx-to-non-Rx switches using the 505(b)(2) pathway",
+   "link": "https://www.raps.org/resource/fda-seeks-feedback-on-rx-to-non-rx-switches-using-the-505-b-2-pathway.html",
+   "summary": "03 Dec 2026 FDA seeks feedback on Rx-to-non-Rx switches using the 505(b)(2) pathway The US Food and Drug Administration (FDA) is seeking public feedback on a path for companies who are not the new drug application (NDA) holder to transition prescription (Rx) drugs to non-prescription (non-RX) status using the 505(b)(2) pathway.",
+   "published": "2026-12-03T12:00:00.000Z",
+   "firstSeen": "2026-12-04T05:26:12.424Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/eu-s-new-pharmaceutical-legislation-to-enter-into-force-this-month.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/eu-s-new-pharmaceutical-legislation-to-enter-into-force-this-month.html",
+   "source": "raps-regulatory-focus",
+   "title": "EU’s new pharmaceutical legislation to enter into force this month",
+   "link": "https://www.raps.org/resource/eu-s-new-pharmaceutical-legislation-to-enter-into-force-this-month.html",
+   "summary": "03 Dec 2026 EU’s new pharmaceutical legislation to enter into force this month The European Union has officially published a significant pharmaceutical reform package that will have wide-ranging implications for the pharmaceutical industry and consumers within the EU. The legislation will enter into force on 23 December 2026 following its publication in the Official Journal of the European Union e",
+   "published": "2026-12-03T12:00:00.000Z",
+   "firstSeen": "2026-12-04T05:26:12.424Z"
+  },
+  "bvmed-regulatorik::https://www.bvmed.de/verband/presse/pressemeldungen/bvmed-konferenz-mdr-revision-in-der-heissen-phase?pk_campaign=src_RSS": {
+   "id": "bvmed-regulatorik::https://www.bvmed.de/verband/presse/pressemeldungen/bvmed-konferenz-mdr-revision-in-der-heissen-phase?pk_campaign=src_RSS",
+   "source": "bvmed-regulatorik",
+   "title": "BVMed-Konferenz: MDR-Revision in der heißen Phase",
+   "link": "https://www.bvmed.de/verband/presse/pressemeldungen/bvmed-konferenz-mdr-revision-in-der-heissen-phase?pk_campaign=src_RSS",
+   "summary": "Die Revision der EU-Medizinprodukte-Verordnung (MDR) befindet sich derzeit in der heißen Phase. Die Trilog-Verhandlungen werden voraussichtlich im Januar 2027 starten, eine politische Einigung sei im ersten Halbjahr 2027 unter der litauischen Ratspräsidentschaft möglich, sagte der zuständige Direktor in der EU-Kommission, Dr. Rainer Becker, auf einer BVMed-Konferenz zum Medizinprodukterecht.",
+   "published": "2026-12-03T07:47:37.000Z",
+   "firstSeen": "2026-12-04T05:26:12.424Z"
+  },
+  "johner-blog::https://www.johner-institut.de/blog/regulatory-affairs/batterieverordnung/": {
+   "id": "johner-blog::https://www.johner-institut.de/blog/regulatory-affairs/batterieverordnung/",
+   "source": "johner-blog",
+   "title": "EU-Batterieverordnung: Was Medizinproduktehersteller wissen müssen",
+   "link": "https://www.johner-institut.de/blog/regulatory-affairs/batterieverordnung/",
+   "summary": "Die EU plant, mit der neuen EU-Verordnung zu Batterien und Altbatterien („Batterieverordnung“) die bestehende Richtlinie 2006/66/EG zu ersetzen. Dieser Artikel klärt darüber auf, 1. Hintergrund a) Zielsetzung Mit der Batterieverordnung möchte die EU den Rechtsrahmen für Batterien modernisieren. Die Verordnung ist eine Reaktion auf die Forderung nach einer umfassenden Überarbeitung und Erweiterung ",
+   "published": "2026-11-24T19:37:00.000Z",
+   "firstSeen": "2026-12-04T05:26:12.424Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/",
+   "source": "medtech-dive",
+   "title": "Abbott, Dexcom face narrower than expected Medicare coverage expansion",
+   "link": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/",
+   "summary": "The continuous glucose monitor coverage proposal is more restrictive than investors had hoped, analysts wrote, leading to a selloff of Dexcom and Abbott stocks.",
+   "published": "2026-12-03T21:00:33.000Z",
+   "firstSeen": "2026-12-04T05:26:12.424Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/fda-must-keep-pace-with-revolutionary-robotic-tech-cdrh-director-says/876344/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/fda-must-keep-pace-with-revolutionary-robotic-tech-cdrh-director-says/876344/",
+   "source": "medtech-dive",
+   "title": "FDA must keep pace with ‘revolutionary’ robotic tech, CDRH director says",
+   "link": "https://www.medtechdive.com/news/fda-must-keep-pace-with-revolutionary-robotic-tech-cdrh-director-says/876344/",
+   "summary": "Autonomous and remotely operated robots could bring surgical expertise to rural and underserved U.S. communities, Dr. Michelle Tarver said at an FDA workshop on the risks and benefits of the devices.",
+   "published": "2026-12-03T20:27:41.000Z",
+   "firstSeen": "2026-12-04T05:26:12.424Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
+   "source": "medtech-dive",
+   "title": "At RSNA, 3 companies highlight AI-generated radiology reports",
+   "link": "https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
+   "summary": "Aidoc and Radiology Partners shared study results at the prominent radiology conference, while Harrison.ai said it received breakthrough designation for a tool that can generate draft reports from images.",
+   "published": "2026-12-03T16:05:59.000Z",
+   "firstSeen": "2026-12-04T05:26:12.424Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/",
+   "source": "medtech-dive",
+   "title": "VDyne raises $167M for head-to-head trial against Edwards device",
+   "link": "https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/",
+   "summary": "The round will support a pivotal trial comparing transcatheter tricuspid valve replacement devices from VDyne and Edwards.",
+   "published": "2026-12-03T15:00:00.000Z",
+   "firstSeen": "2026-12-04T05:26:12.424Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-11-27T14:06:56.600Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": null,
    "lastError": null,
-   "fetched": 6
+   "fetched": 7
   },
   "team-nb": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
-   "lastNew": "2026-11-26T14:08:52.492Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
    "lastError": null,
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": null,
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-11-17T13:42:31.231Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
-   "fetched": 10
+   "fetched": 11
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
-   "lastNew": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
-   "lastNew": "2026-11-24T15:03:57.146Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
-   "lastNew": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-12-01T22:56:30.560Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
-   "lastNew": "2026-11-26T14:08:52.492Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 236
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
    "lastNew": "2026-11-30T15:56:03.666Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-03T04:04:43.733Z",
-   "lastOk": "2026-12-03T04:04:43.733Z",
-   "lastNew": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 52
   }
@@ -10592,7 +10682,7 @@
     "https://www.dinmedia.de/de/norm-entwurf/pr-nf-iso-7206-6/408222710": "PR NF ISO 7206-6:2026-10-14 - Entwurf",
     "https://www.dinmedia.de/de/norm/bs-iso-5833/408588121": "BS ISO 5833:2026-10-12"
    },
-   "textHash": "1da1cfm"
+   "textHash": "1w2tcvx"
   }
  }
 }
