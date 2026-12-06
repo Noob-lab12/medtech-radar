@@ -336,18 +336,6 @@
    "published": "2026-06-10T14:11:31.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
-  "team-nb::https://www.team-nb.org/esip-team-nb-cpme-tuv-verband-ig-nb-unified-for-a-better-wet-approach/": {
-   "id": "team-nb::https://www.team-nb.org/esip-team-nb-cpme-tuv-verband-ig-nb-unified-for-a-better-wet-approach/",
-   "source": "team-nb",
-   "sourceName": "Team-NB (Benannte Stellen)",
-   "category": "EU",
-   "lang": "en",
-   "title": "ESIP, TEAM-NB, CPME, TÜV Verband, IG-NB unified for a better WET approach",
-   "link": "https://www.team-nb.org/esip-team-nb-cpme-tuv-verband-ig-nb-unified-for-a-better-wet-approach/",
-   "summary": "Team NB is pleased to co sign, together with the European Social Insurance Platform (ESIP), the Association of Mutual Benefit Societies (AIM), the Standing Committee of European Doctors (CPME), TÜV Verband and the Interest Group of Notified Bodies (IG NB), this joint stakeholder statement. The statement highlights shared concerns among healthcare insurers, [...] L’article ESIP, TEAM-NB, CPME, TÜV ",
-   "published": "2026-06-08T08:30:03.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
   "bfarm-medizinprodukte::https://www.bfarm.de/SharedDocs/Risikoinformationen/Medizinprodukte/DE/Brustimplantate_ALCL_FDA.html": {
    "id": "bfarm-medizinprodukte::https://www.bfarm.de/SharedDocs/Risikoinformationen/Medizinprodukte/DE/Brustimplantate_ALCL_FDA.html",
    "source": "bfarm-medizinprodukte",
@@ -9945,209 +9933,338 @@
    "summary": "The round will support a pivotal trial comparing transcatheter tricuspid valve replacement devices from VDyne and Edwards.",
    "published": "2026-12-03T15:00:00.000Z",
    "firstSeen": "2026-12-04T05:26:12.424Z"
+  },
+  "medtech-europe::https://www.medtecheurope.org/2026/12/04/medtech-europe-in-the-headlines-in-november-2026/": {
+   "id": "medtech-europe::https://www.medtecheurope.org/2026/12/04/medtech-europe-in-the-headlines-in-november-2026/",
+   "source": "medtech-europe",
+   "title": "MedTech Europe in the headlines in November 2026",
+   "link": "https://www.medtecheurope.org/2026/12/04/medtech-europe-in-the-headlines-in-november-2026/",
+   "summary": "Recent media coverage put MedTech Europe’s regulatory and policy priorities in the spotlight, from the MDR/IVDR revision and rules for AI-enabled medical technologies to value-based procurement, diagnostics and the EU’s digital and cybersecurity frameworks. MedTech Europe’s Facts & Figures 2026 and Data Hub also informed coverage of European market trends. Medical devices need to reach […] The pos",
+   "published": "2026-12-04T09:25:19.000Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "medtech-europe::https://www.medtecheurope.org/2026/12/04/medtech-europe-high-level-engagements-around-the-hera-industry-days-2026/": {
+   "id": "medtech-europe::https://www.medtecheurope.org/2026/12/04/medtech-europe-high-level-engagements-around-the-hera-industry-days-2026/",
+   "source": "medtech-europe",
+   "title": "MedTech Europe high-level engagements around the HERA Industry Days 2026",
+   "link": "https://www.medtecheurope.org/2026/12/04/medtech-europe-high-level-engagements-around-the-hera-industry-days-2026/",
+   "summary": "On the side of the 2026 HERA Industry Days, MedTech Europe was honoured to represent the European medical technology industry at two high-level events with the European Commission, creating an important dialogue between policymakers and stakeholders on healthcare resilience and the value of international cooperation, and shaping Europe’s preparedness priorities. MedTech Europe had the opportunity ",
+   "published": "2026-12-04T09:23:44.000Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "medtech-europe::https://www.medtecheurope.org/2026/12/04/medtech-europe-responds-to-the-first-eu-review-of-the-international-procurement-instrument/": {
+   "id": "medtech-europe::https://www.medtecheurope.org/2026/12/04/medtech-europe-responds-to-the-first-eu-review-of-the-international-procurement-instrument/",
+   "source": "medtech-europe",
+   "title": "MedTech Europe responds to the first EU review of the International Procurement Instrument",
+   "link": "https://www.medtecheurope.org/2026/12/04/medtech-europe-responds-to-the-first-eu-review-of-the-international-procurement-instrument/",
+   "summary": "MedTech Europe responded to the European Commission’s consultation on the first review of the International Procurement Instrument (IPI). The instrument aims to improve access for European companies to public procurement markets outside the EU. The submission focused on how the first IPI measure, concerning medical devices from China, has been applied in EU public tenders […] The post MedTech Euro",
+   "published": "2026-12-04T09:23:20.000Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "medtech-europe::https://www.medtecheurope.org/2026/12/04/us-proposes-tariffs-on-eu-following-section-301-investigation-into-structural-excess-capacity/": {
+   "id": "medtech-europe::https://www.medtecheurope.org/2026/12/04/us-proposes-tariffs-on-eu-following-section-301-investigation-into-structural-excess-capacity/",
+   "source": "medtech-europe",
+   "title": "US proposes tariffs on EU following Section 301 investigation into structural excess capacity",
+   "link": "https://www.medtecheurope.org/2026/12/04/us-proposes-tariffs-on-eu-following-section-301-investigation-into-structural-excess-capacity/",
+   "summary": "On 25 November 2026, the Office of the United States Trade Representative (USTR) proposed a 15% tariff rate on goods originating in the EU following its investigation into structural excess capacity in manufacturing. The proposed 15% rate would include any most-favoured-nation (MFN) duties and Section 301 tariffs already in place. USTR is also considering a […] The post US proposes tariffs on EU f",
+   "published": "2026-12-04T09:22:03.000Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "medtech-europe::https://www.medtecheurope.org/2026/12/04/eudamed-reaches-a-major-milestone-with-7-5-million-device-records-transparently-available/": {
+   "id": "medtech-europe::https://www.medtecheurope.org/2026/12/04/eudamed-reaches-a-major-milestone-with-7-5-million-device-records-transparently-available/",
+   "source": "medtech-europe",
+   "title": "EUDAMED reaches a major milestone with 7.5 million device records transparently available",
+   "link": "https://www.medtecheurope.org/2026/12/04/eudamed-reaches-a-major-milestone-with-7-5-million-device-records-transparently-available/",
+   "summary": "On 28 November 2026, the transition period for registering existing devices in EUDAMED, in the European Database on Medical Devices came to an end. The Unique Device Identification (UDI)/Device Registration module should now contain records including both legacy devices and devices under the MDR and IVDR where the first unit was placed on the EU […] The post EUDAMED reaches a major milestone with ",
+   "published": "2026-12-04T09:18:09.000Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "medtech-europe::https://www.medtecheurope.org/2026/12/04/last-calls-under-the-current-ihi-programme-shape-europes-next-health-research/": {
+   "id": "medtech-europe::https://www.medtecheurope.org/2026/12/04/last-calls-under-the-current-ihi-programme-shape-europes-next-health-research/",
+   "source": "medtech-europe",
+   "title": "Last calls under the current IHI programme: shape Europe’s next health research",
+   "link": "https://www.medtecheurope.org/2026/12/04/last-calls-under-the-current-ihi-programme-shape-europes-next-health-research/",
+   "summary": "The Innovative Health Initiative (IHI) has published updated draft topic texts for Calls 14 and 15, which are planned to launch in early 2027. These will be the last calls launched under the current programme. Publishing the drafts early gives applicants time to prepare a strong proposal and build the right consortium. Call 14 is […] The post Last calls under the current IHI programme: shape Europ",
+   "published": "2026-12-04T09:16:58.000Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "medtech-europe::https://www.medtecheurope.org/2026/12/03/medtech-europe-welcomes-european-parliament-sant-committee-position-on-medical-devices-and-in-vitro-diagnostics-regulations-revision/": {
+   "id": "medtech-europe::https://www.medtecheurope.org/2026/12/03/medtech-europe-welcomes-european-parliament-sant-committee-position-on-medical-devices-and-in-vitro-diagnostics-regulations-revision/",
+   "source": "medtech-europe",
+   "title": "MedTech Europe welcomes European Parliament SANT Committee position on Medical Devices and In Vitro Diagnostics Regulations revision",
+   "link": "https://www.medtecheurope.org/2026/12/03/medtech-europe-welcomes-european-parliament-sant-committee-position-on-medical-devices-and-in-vitro-diagnostics-regulations-revision/",
+   "summary": "Brussels, 3 December 2026 – MedTech Europe welcomes today’s vote by the European Parliament’s Committee on Public Health (SANT) on the European Commission’s proposal to revise the Medical Devices Regulation (MDR) and In Vitro Diagnostics Regulation (IVDR). The committee’s position marks an important step towards delivering a simpler, more predictable, and innovation-friendly regulatory framework f",
+   "published": "2026-12-03T11:00:59.000Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "din-medizinprodukte-watch::change::gwkxf5": {
+   "id": "din-medizinprodukte-watch::change::gwkxf5",
+   "source": "din-medizinprodukte-watch",
+   "title": "Seiteninhalt geändert: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "link": "https://www.dinmedia.de/de/fachgebiete/medizinprodukte/search/1056424!search-fg?state=H4sIAAAAAAAAAF2RyW6DMBBA_8VnDgGSKOWWKlKVS4Sa3KoeBjMBF2PT8bgSjfLvRUpY3ON7s2iWm5DQsaxBZMZrHYkrSGQnsts9ElDYYzkGwPyiqpBOQ6oQM7_7glQTujMDexe6C1KrzNN5V0GBhyGrHftLT4SGDwRXHl1p5Z4W1JxoAZe-wwl7Y6DF-B8nC_4BHYc4RWvFLkfKoRoaxqtIKPmcXrdFdfbFF0p-I-u7scJK6TtgZQ3oIPDtkfpHLXmNDqfxHQLJ-tXapgVqQns0IZ8sY2guivWs7HwVx77scyBo3aiYoMRgqkePPSHMDx12zIFrkX2IAj3XWalMEme77Uu6227WwwJLnaw3ySpJ41R8RqIjW3rJ8wPuf_tdR39IAgAA&hitsPerPage=50&sort=AUSGABE%20desc",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-12-06T13:48:22.473Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+   "source": "federal-register-fda",
+   "title": "Administrative Detention of Tobacco Products",
+   "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+   "summary": "The Food and Drug Administration is proposing to establish requirements for the administrative detention of tobacco products believed to be adulterated or misbranded under the Federal Food, Drug, and Cosmetic Act. This action, if finalized, will allow FDA to detain such products if encountered during inspections of facilities or vehicles where tobacco products are manufactured, processed, packed, ",
+   "published": "2026-12-04",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Hematology and Pathology Devices; Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate",
+   "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating",
+   "summary": "The Food and Drug Administration (FDA) is classifying the automated cell-locating device for bone marrow aspirate into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the automated cell-locating device for bone marrow aspirate. We are taking this action because we have deter",
+   "published": "2026-12-04",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Table Mounted Miniaturized Electromechanical Surgical System",
+   "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized",
+   "summary": "The Food and Drug Administration (FDA) is classifying the table mounted miniaturized electromechanical surgical system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the table mounted miniaturized electromechanical surgical system. We are taking this action because we ",
+   "published": "2026-12-04",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "emergo-news-watch::https://www.emergobyul.com/news/how-mfdss-new-clinical-evaluation-framework-may-streamline-market-entry": {
+   "id": "emergo-news-watch::https://www.emergobyul.com/news/how-mfdss-new-clinical-evaluation-framework-may-streamline-market-entry",
+   "source": "emergo-news-watch",
+   "title": "new Regulatory Update Dec 4, 2026 How MFDS’s New Clinical Evaluation Framework May Streamline Market Entry Explore South Korea&#039;s new MFDS clinical evaluation report requirements and how existing ",
+   "link": "https://www.emergobyul.com/news/how-mfdss-new-clinical-evaluation-framework-may-streamline-market-entry",
+   "summary": "Neu verlinkt auf: Emergo by UL – News (Überwachung)",
+   "published": "2026-12-06T13:48:22.473Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/brand-name-drugmakers-generic-drugmakers-at-odds-over-voquenza-exclusivity.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/brand-name-drugmakers-generic-drugmakers-at-odds-over-voquenza-exclusivity.html",
+   "source": "raps-regulatory-focus",
+   "title": "Brand-name drugmakers, generic drugmakers at odds over Voquenza exclusivity",
+   "link": "https://www.raps.org/resource/brand-name-drugmakers-generic-drugmakers-at-odds-over-voquenza-exclusivity.html",
+   "summary": "04 Dec 2026 Brand-name drugmakers, generic drugmakers at odds over Voquenza exclusivity Brand-name drugmakers and generic drugmakers are at odds over the US Food and Drug Administration’s (FDA) interpretation of how it applies marketing exclusivity to drugs that are eligible for exclusivity meant to incentivize new chemical entitles (NCEs) and drugs to treat infectious diseases.",
+   "published": "2026-12-04T12:00:00.000Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/",
+   "source": "medtech-dive",
+   "title": "Boston Scientific wins FDA approval for IVL catheter to challenge J&J",
+   "link": "https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/",
+   "summary": "Leerink analysts see Seismiq 4CE as “a potentially underappreciated source of upside” for Boston Scientific.",
+   "published": "2026-12-04T09:36:56.000Z",
+   "firstSeen": "2026-12-06T13:48:22.473Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-11-27T14:06:56.600Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": null,
    "lastError": null,
-   "fetched": 7
+   "fetched": 8
   },
   "team-nb": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
    "lastError": null,
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": null,
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
-   "lastNew": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-11-17T13:42:31.231Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
    "fetched": 11
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
-   "lastNew": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
-   "lastNew": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
-   "lastNew": "2026-12-01T22:56:30.560Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-11-29T13:39:15.717Z",
    "lastError": null,
    "fetched": 236
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
-   "lastNew": "2026-11-30T15:56:03.666Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-04T05:26:12.424Z",
-   "lastOk": "2026-12-04T05:26:12.424Z",
-   "lastNew": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 52
   }
@@ -10612,6 +10729,7 @@
     "https://www.emergobyul.com/resources/ivdr-resource-center": "IVDR Resource Center",
     "https://www.emergobyul.com/resources/latam-resource-center": "LATAM Resource Center",
     "https://www.emergobyul.com/resources/asia-resource-center": "Asia Resource Center",
+    "https://www.emergobyul.com/news/how-mfdss-new-clinical-evaluation-framework-may-streamline-market-entry": "new Regulatory Update Dec 4, 2026 How MFDS’s New Clinical Evaluation Framework May Streamline Market Entry Explore South Korea&#039;s new MFDS clinical evaluation report requirements and how existing ",
     "https://www.emergobyul.com/news/qsit-qmsr-how-fda-medical-device-inspections-have-changed": "Regulatory Update Nov 25, 2026 From QSIT to QMSR: How FDA Medical Device Inspections Have Changed Explore how FDA medical device inspections have changed under the QMSR, including risk-based inspectio",
     "https://www.emergobyul.com/news/fdas-qmsr-town-hall-and-new-medical-device-inspection-program": "Regulatory Update Nov 5, 2026 FDA’s QMSR Town Hall and the New Medical Device Inspection Program Explore the FDA’s QMSR inspection program, including its risk-based approach, inspection models and key",
     "https://www.emergobyul.com/news/confirmation-indefinite-recognition-ce-marked-medical-devices-great-britain": "Regulatory Update Oct 28, 2026 Confirmation of Indefinite Recognition of CE Marked Medical Devices in Great Britain The MHRA confirms indefinite CE marking recognition in Great Britain and extends acc",
@@ -10622,10 +10740,9 @@
     "https://www.emergobyul.com/news/us-fda-cdrh-announces-guidance-document-priorities-fiscal-year-2027": "Regulatory Update Oct 14, 2026 US FDA CDRH Announces Guidance Document Priorities for Fiscal Year 2027 The U.S. FDA outlines its FY 2027 guidance priorities, including its highest-priority A-List, mod",
     "https://www.emergobyul.com/news/europe-targets-revised-mdr-and-ivdr-adoption-q2-q3-2027": "Regulatory Update Oct 9, 2026 Europe Targets Revised MDR and IVDR Adoption in Q2-Q3 2027 MDR and IVDR revisions could ease requirements, but industry concerns remain. Adoption is targeted for 2027, wi",
     "https://www.emergobyul.com/news/switzerland-outlines-timeline-reliance-us-fda-medical-device-authorizations": "Regulatory Update Oct 9, 2026 Switzerland Outlines Timeline for Reliance on US FDA Medical Device Authorizations Switzerland outlines next steps toward a regulatory reliance mechanism for FDA-authoriz",
-    "https://www.emergobyul.com/news/bringing-medical-device-us-market-perspectives-and-considerations": "Insights Oct 1, 2026 Bringing a Medical Device to the US Market: Perspectives and Considerations Explore key FDA requirements, regulatory pathways and common challenges for bringing a medical device t",
-    "https://www.emergobyul.com/news/eaar-2026-key-eu-regulatory-developments": "Regulatory Update Sep 13, 2026 EAAR 2026: Key EU Regulatory Developments Learn about proposed MDR and IVDR changes, EUDAMED milestones, clinical evidence trends and other key topics discussed..."
+    "https://www.emergobyul.com/news/bringing-medical-device-us-market-perspectives-and-considerations": "Insights Oct 1, 2026 Bringing a Medical Device to the US Market: Perspectives and Considerations Explore key FDA requirements, regulatory pathways and common challenges for bringing a medical device t"
    },
-   "textHash": "1enwykj"
+   "textHash": "1ho8fn6"
   },
   "din-medizinprodukte-watch": {
    "links": {
@@ -10682,7 +10799,7 @@
     "https://www.dinmedia.de/de/norm-entwurf/pr-nf-iso-7206-6/408222710": "PR NF ISO 7206-6:2026-10-14 - Entwurf",
     "https://www.dinmedia.de/de/norm/bs-iso-5833/408588121": "BS ISO 5833:2026-10-12"
    },
-   "textHash": "1w2tcvx"
+   "textHash": "gwkxf5"
   }
  }
 }
