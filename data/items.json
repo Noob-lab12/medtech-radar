@@ -324,18 +324,6 @@
    "published": "2026-06-11T12:33:06.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
-  "team-nb::https://www.team-nb.org/team-nb-position-paper-on-ivdr-application-and-appropriate-surveillance-transfer-agreement/": {
-   "id": "team-nb::https://www.team-nb.org/team-nb-position-paper-on-ivdr-application-and-appropriate-surveillance-transfer-agreement/",
-   "source": "team-nb",
-   "sourceName": "Team-NB (Benannte Stellen)",
-   "category": "EU",
-   "lang": "en",
-   "title": "TEAM NB Position Paper on IVDR Application and appropriate surveillance Transfer agreement",
-   "link": "https://www.team-nb.org/team-nb-position-paper-on-ivdr-application-and-appropriate-surveillance-transfer-agreement/",
-   "summary": "Team-NB members adopted, a template Agreement form related to the transfer of ivdr formal application and of appropriate surveillance of legacy devices specifying the terms of the transfer in respect of legacy devices covered by Directives certificates. Team-NB-PositionPaper-IVDR-Application-and-appropriate-surveillance-Transfer-agreement-V1-20260610 L’article TEAM NB Position Paper on IVDR Applic",
-   "published": "2026-06-10T14:11:31.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
   "bfarm-medizinprodukte::https://www.bfarm.de/SharedDocs/Risikoinformationen/Medizinprodukte/DE/Brustimplantate_ALCL_FDA.html": {
    "id": "bfarm-medizinprodukte::https://www.bfarm.de/SharedDocs/Risikoinformationen/Medizinprodukte/DE/Brustimplantate_ALCL_FDA.html",
    "source": "bfarm-medizinprodukte",
@@ -1304,16 +1292,6 @@
    "typeHint": "rechtsakt",
    "firstSeen": "2026-07-17T15:30:01.515Z"
   },
-  "federal-register-fda::https://www.federalregister.gov/documents/2026/06/10/2026-11589/medical-devices-ear-nose-and-throat-devices-classification-of-the-combined-acoustic-and-electrical": {
-   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/06/10/2026-11589/medical-devices-ear-nose-and-throat-devices-classification-of-the-combined-acoustic-and-electrical",
-   "source": "federal-register-fda",
-   "title": "Medical Devices; Ear, Nose, and Throat Devices; Classification of the Combined Acoustic and Electrical External Stimulation Device for the Relief of Tinnitus",
-   "link": "https://www.federalregister.gov/documents/2026/06/10/2026-11589/medical-devices-ear-nose-and-throat-devices-classification-of-the-combined-acoustic-and-electrical",
-   "summary": "The Food and Drug Administration (FDA) is classifying the combined acoustic and electrical external stimulation device for the relief of tinnitus into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the combined acoustic and electrical external stimulation device for the rel",
-   "published": "2026-06-10",
-   "typeHint": "rechtsakt",
-   "firstSeen": "2026-07-17T15:30:01.515Z"
-  },
   "medtech-dive::https://www.medtechdive.com/news/abbott-discloses-cyberattack-on-cancer-diagnostics-business/825529/": {
    "id": "medtech-dive::https://www.medtechdive.com/news/abbott-discloses-cyberattack-on-cancer-diagnostics-business/825529/",
    "source": "medtech-dive",
@@ -1582,15 +1560,6 @@
    "link": "https://ec.europa.eu/newsroom/dae/redirection/item/946754",
    "summary": "The European Commission has presented an Action Plan on Cybersecurity and Artificial Intelligence to support the safe and responsible use of AI while strengthening Europe's cybersecurity.",
    "published": "2026-07-07T07:56:00.000Z",
-   "firstSeen": "2026-07-19T15:27:10.268Z"
-  },
-  "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/942197": {
-   "id": "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/942197",
-   "source": "eu-ai-office",
-   "title": "How to sign the Code of Practice on transparency of AI-generated content",
-   "link": "https://ec.europa.eu/newsroom/dae/redirection/item/942197",
-   "summary": "The AI Office invites providers and deployers to sign the Code of Practice on Transparency of AI-generated content.",
-   "published": "2026-06-10T07:40:00.000Z",
    "firstSeen": "2026-07-19T15:27:10.268Z"
   },
   "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/946379": {
@@ -10062,209 +10031,272 @@
    "summary": "Leerink analysts see Seismiq 4CE as “a potentially underappreciated source of upside” for Boston Scientific.",
    "published": "2026-12-04T09:36:56.000Z",
    "firstSeen": "2026-12-06T13:48:22.473Z"
+  },
+  "ec-medical-devices::https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en#fsca-pdf-40": {
+   "id": "ec-medical-devices::https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en#fsca-pdf-40",
+   "source": "ec-medical-devices",
+   "title": "New Field Safety Corrective Action form – FSCA 4.0 PDF mandatory from 1st April 2027",
+   "link": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en#fsca-pdf-40",
+   "summary": "New Field Safety Corrective Action form – FSCA 4.0 PDF mandatory from 1st April 2027",
+   "published": "2026-12-06T23:00:00.000Z",
+   "firstSeen": "2026-12-07T15:55:56.952Z"
+  },
+  "dg-sante::https://health.ec.europa.eu/latest-updates/new-field-safety-corrective-action-form-fsca-40-pdf-mandatory-1st-april-2027-2026-12-07_en": {
+   "id": "dg-sante::https://health.ec.europa.eu/latest-updates/new-field-safety-corrective-action-form-fsca-40-pdf-mandatory-1st-april-2027-2026-12-07_en",
+   "source": "dg-sante",
+   "title": "Medical devices",
+   "link": "https://health.ec.europa.eu/latest-updates/new-field-safety-corrective-action-form-fsca-40-pdf-mandatory-1st-april-2027-2026-12-07_en",
+   "summary": "New Field Safety Corrective Action form – FSCA 4.0 PDF mandatory from 1st April 2027",
+   "published": "2026-12-07T15:49:39.000Z",
+   "firstSeen": "2026-12-07T15:55:56.952Z"
+  },
+  "team-nb::https://www.team-nb.org/new-training-for-manufacturers-ivdr-cdx/": {
+   "id": "team-nb::https://www.team-nb.org/new-training-for-manufacturers-ivdr-cdx/",
+   "source": "team-nb",
+   "title": "New Training for Manufacturers : IVDR CDx",
+   "link": "https://www.team-nb.org/new-training-for-manufacturers-ivdr-cdx/",
+   "summary": "TEAM-NB set up a new ½ day training for manufacturers seeking conformity assessment of Companion Diagnostics (CDx) under the IVDR. It is planned on April 6th morning. More info available in the leaflet thanks to a click: Leaflet-IVDR-CDx-Training-20270406 For registration, follow the link: Manufacturers Training L’article New Training for Manufacturers : IVDR CDx est apparu en premier sur team-nb.",
+   "published": "2026-12-07T08:00:25.000Z",
+   "firstSeen": "2026-12-07T15:55:56.952Z"
+  },
+  "mdcg-guidance-watch::change::16oncg2": {
+   "id": "mdcg-guidance-watch::change::16oncg2",
+   "source": "mdcg-guidance-watch",
+   "title": "Seiteninhalt geändert: MDCG-Guidance-Seite (Überwachung)",
+   "link": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-12-07T15:55:56.952Z",
+   "firstSeen": "2026-12-07T15:55:56.952Z"
+  },
+  "din-medizinprodukte-watch::change::o2ymi8": {
+   "id": "din-medizinprodukte-watch::change::o2ymi8",
+   "source": "din-medizinprodukte-watch",
+   "title": "Seiteninhalt geändert: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "link": "https://www.dinmedia.de/de/fachgebiete/medizinprodukte/search/1056424!search-fg?state=H4sIAAAAAAAAAF2RyW6DMBBA_8VnDgGSKOWWKlKVS4Sa3KoeBjMBF2PT8bgSjfLvRUpY3ON7s2iWm5DQsaxBZMZrHYkrSGQnsts9ElDYYzkGwPyiqpBOQ6oQM7_7glQTujMDexe6C1KrzNN5V0GBhyGrHftLT4SGDwRXHl1p5Z4W1JxoAZe-wwl7Y6DF-B8nC_4BHYc4RWvFLkfKoRoaxqtIKPmcXrdFdfbFF0p-I-u7scJK6TtgZQ3oIPDtkfpHLXmNDqfxHQLJ-tXapgVqQns0IZ8sY2guivWs7HwVx77scyBo3aiYoMRgqkePPSHMDx12zIFrkX2IAj3XWalMEme77Uu6227WwwJLnaw3ySpJ41R8RqIjW3rJ8wPuf_tdR39IAgAA&hitsPerPage=50&sort=AUSGABE%20desc",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-12-07T15:55:56.952Z",
+   "firstSeen": "2026-12-07T15:55:56.952Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/jj-launches-monarch-robotic-surgery-platform-for-urology-in-us/876523/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/jj-launches-monarch-robotic-surgery-platform-for-urology-in-us/876523/",
+   "source": "medtech-dive",
+   "title": "J&J launches Monarch robotic surgery platform for urology in US",
+   "link": "https://www.medtechdive.com/news/jj-launches-monarch-robotic-surgery-platform-for-urology-in-us/876523/",
+   "summary": "Physicians have performed the first commercial cases using the platform, which J&J designed to improve kidney stone procedures.",
+   "published": "2026-12-07T10:19:34.000Z",
+   "firstSeen": "2026-12-07T15:55:56.952Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/spons/the-letter-nobody-wants-why-cybersecurity-is-stalling-medical-device-submi/875814/": {
+   "id": "medtech-dive::https://www.medtechdive.com/spons/the-letter-nobody-wants-why-cybersecurity-is-stalling-medical-device-submi/875814/",
+   "source": "medtech-dive",
+   "title": "The letter nobody wants: Why cybersecurity is stalling medical device submissions",
+   "link": "https://www.medtechdive.com/spons/the-letter-nobody-wants-why-cybersecurity-is-stalling-medical-device-submi/875814/",
+   "summary": "Why cybersecurity must be designed into medical devices from the start.",
+   "published": "2026-12-07T10:00:00.000Z",
+   "firstSeen": "2026-12-07T15:55:56.952Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
-   "lastNew": "2026-11-29T13:39:15.717Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
-   "lastNew": "2026-11-27T14:06:56.600Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 8
   },
   "team-nb": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
-   "lastNew": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
    "lastOk": "2026-12-06T13:48:22.473Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
-   "lastError": null,
+   "lastError": "Request timed out after 20000ms",
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": null,
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-11-17T13:42:31.231Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
-   "fetched": 11
+   "fetched": 13
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
-   "lastNew": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
-   "lastNew": "2026-11-29T13:39:15.717Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
-   "fetched": 236
+   "fetched": 235
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
    "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-06T13:48:22.473Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
-   "lastNew": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 52
   }
@@ -10484,7 +10516,6 @@
     "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en": "New guidance document MDCG 2026-7 on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)",
     "https://ec.europa.eu/newsroom/sante/newsletter-archives/81425": "Watch it back! Webinar on pilot coordinated assessment for medical devices",
     "https://ec.europa.eu/newsroom/sante/newsletter-archives/81351": "EU-Singapore: Working arrangement signed for greater collaboration on public health",
-    "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-6-guidance-clinical-evidence-orphan-ivds-2026-11-03_en": "New guidance document MDCG 2026-6 on Guidance on clinical evidence for orphan IVDs",
     "https://ec.europa.eu/health/medical-devices-sector/latest-updates_en": "See all",
     "https://ec.europa.eu/health/medical-devices-sector/events_en?f%5B0%5D=topic_topic%3A143": "Events",
     "https://ec.europa.eu/health/medical-devices-sector/publications_en?f%5B0%5D=oe_publication_type%3Ahttp%3A//publications.europa.eu/resource/authority/resource-type/PUB_GEN": "Publications",
@@ -10509,7 +10540,7 @@
     "https://commission.europa.eu/legal-notice_en": "Legal notice",
     "https://health.ec.europa.eu/accessibility-statement_en": "Accessibility"
    },
-   "textHash": "1nyanxu"
+   "textHash": "16oncg2"
   },
   "harmonised-normen-watch": {
    "links": {
@@ -10799,7 +10830,7 @@
     "https://www.dinmedia.de/de/norm-entwurf/pr-nf-iso-7206-6/408222710": "PR NF ISO 7206-6:2026-10-14 - Entwurf",
     "https://www.dinmedia.de/de/norm/bs-iso-5833/408588121": "BS ISO 5833:2026-10-12"
    },
-   "textHash": "gwkxf5"
+   "textHash": "o2ymi8"
   }
  }
 }
