@@ -60,18 +60,6 @@
    "published": "2026-06-17T08:07:34.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
-  "ec-medical-devices::https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en": {
-   "id": "ec-medical-devices::https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en",
-   "source": "ec-medical-devices",
-   "sourceName": "EU-Kommission – Medical Devices",
-   "category": "EU",
-   "lang": "en",
-   "title": "Update MIR 7.3.1. form – Updated XSD-XSL files for field 4.3.3.d. and Changelog file (SB 11252)",
-   "link": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en",
-   "summary": "Update MIR 7.3.1. form – Updated XSD-XSL files for field 4.3.3.d. and Changelog file (SB 11252)",
-   "published": "2026-06-11T13:32:13.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
   "ec-harmonised-standards::https://eur-lex.europa.eu/eli/dec_impl/2026/1231/oj": {
    "id": "ec-harmonised-standards::https://eur-lex.europa.eu/eli/dec_impl/2026/1231/oj",
    "source": "ec-harmonised-standards",
@@ -216,18 +204,6 @@
    "published": "2026-06-16T15:04:13.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
-  "dg-sante::https://health.ec.europa.eu/latest-updates/update-mir-731-form-updated-xsd-xsl-files-field-433d-and-changelog-file-sb-11252-2026-06-11_en": {
-   "id": "dg-sante::https://health.ec.europa.eu/latest-updates/update-mir-731-form-updated-xsd-xsl-files-field-433d-and-changelog-file-sb-11252-2026-06-11_en",
-   "source": "dg-sante",
-   "sourceName": "EU-Kommission – DG SANTE Newsroom",
-   "category": "EU",
-   "lang": "en",
-   "title": "Medical devices",
-   "link": "https://health.ec.europa.eu/latest-updates/update-mir-731-form-updated-xsd-xsl-files-field-433d-and-changelog-file-sb-11252-2026-06-11_en",
-   "summary": "Update MIR 7.3.1. form – Updated XSD-XSL files for field 4.3.3.d. and Changelog file (SB 11252)",
-   "published": "2026-06-11T13:04:59.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
   "team-nb::https://www.team-nb.org/team-nb-2nd-eu-regulations-discussion-day-2026-november-6th/": {
    "id": "team-nb::https://www.team-nb.org/team-nb-2nd-eu-regulations-discussion-day-2026-november-6th/",
    "source": "team-nb",
@@ -310,18 +286,6 @@
    "link": "https://www.team-nb.org/micro-and-small-manufacturers-supported-by-team-nb/",
    "summary": "Notified bodies fully support the objective of strengthening the position of micro and small manufacturers within the European regulatory framework and ensuring continued patient access to safe and effective medical technologies. Team NB will continue to support SMEs through good value training to help them understand QMS/TD expectations. That said, it is [...] L’article Micro and small manufactur",
    "published": "2026-06-16T14:46:52.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
-  "team-nb::https://www.team-nb.org/team-nb-representatives-at-the-european-parliament/": {
-   "id": "team-nb::https://www.team-nb.org/team-nb-representatives-at-the-european-parliament/",
-   "source": "team-nb",
-   "sourceName": "Team-NB (Benannte Stellen)",
-   "category": "EU",
-   "lang": "en",
-   "title": "Team-NB representatives at the European Parliament",
-   "link": "https://www.team-nb.org/team-nb-representatives-at-the-european-parliament/",
-   "summary": "L’article Team-NB representatives at the European Parliament est apparu en premier sur team-nb.",
-   "published": "2026-06-11T12:33:06.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
   "bfarm-medizinprodukte::https://www.bfarm.de/SharedDocs/Risikoinformationen/Medizinprodukte/DE/Brustimplantate_ALCL_FDA.html": {
@@ -825,15 +789,6 @@
    "published": "2026-07-01T03:00:00.000Z",
    "firstSeen": "2026-07-17T15:24:09.122Z"
   },
-  "pmda-top::https://www.pmda.go.jp/english/review-services/reviews/approved-information/devices/0001.html": {
-   "id": "pmda-top::https://www.pmda.go.jp/english/review-services/reviews/approved-information/devices/0001.html",
-   "source": "pmda-top",
-   "title": "[SHINSA]List of Approved Medical Devices: April 2004 to September 2025",
-   "link": "https://www.pmda.go.jp/english/review-services/reviews/approved-information/devices/0001.html",
-   "summary": "",
-   "published": "2026-06-11T03:00:00.000Z",
-   "firstSeen": "2026-07-17T15:24:09.122Z"
-  },
   "fda-device-recalls::Z-2623-2026": {
    "id": "fda-device-recalls::Z-2623-2026",
    "source": "fda-device-recalls",
@@ -1269,26 +1224,6 @@
    "link": "https://www.federalregister.gov/documents/2026/06/17/2026-12165/medical-devices-gastroenterology-urology-devices-classification-of-the-ingestible-gastrointestinal",
    "summary": "The Food and Drug Administration (FDA) is classifying the ingestible gastrointestinal blood detection capsule into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ingestible gastrointestinal blood detection capsule. We are taking this action because we have determined th",
    "published": "2026-06-17",
-   "typeHint": "rechtsakt",
-   "firstSeen": "2026-07-17T15:30:01.515Z"
-  },
-  "federal-register-fda::https://www.federalregister.gov/documents/2026/06/11/2026-11740/medical-devices-immunology-and-microbiology-devices-classification-of-the-spinal-muscular-atrophy": {
-   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/06/11/2026-11740/medical-devices-immunology-and-microbiology-devices-classification-of-the-spinal-muscular-atrophy",
-   "source": "federal-register-fda",
-   "title": "Medical Devices; Immunology and Microbiology Devices; Classification of the Spinal Muscular Atrophy Newborn Screening Test System",
-   "link": "https://www.federalregister.gov/documents/2026/06/11/2026-11740/medical-devices-immunology-and-microbiology-devices-classification-of-the-spinal-muscular-atrophy",
-   "summary": "The Food and Drug Administration (FDA) is classifying the Spinal Muscular Atrophy newborn screening test system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the Spinal Muscular Atrophy newborn screening test system. We are taking this action because we have determine",
-   "published": "2026-06-11",
-   "typeHint": "rechtsakt",
-   "firstSeen": "2026-07-17T15:30:01.515Z"
-  },
-  "federal-register-fda::https://www.federalregister.gov/documents/2026/06/11/2026-11739/medical-devices-immunology-and-microbiology-devices-classification-of-the-simple-point-of-care": {
-   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/06/11/2026-11739/medical-devices-immunology-and-microbiology-devices-classification-of-the-simple-point-of-care",
-   "source": "federal-register-fda",
-   "title": "Medical Devices; Immunology and Microbiology Devices; Classification of the Simple Point-of-Care Device to Directly Detect SARS-CoV-2 Viral Targets From Clinical Specimens in Near-Patient Settings",
-   "link": "https://www.federalregister.gov/documents/2026/06/11/2026-11739/medical-devices-immunology-and-microbiology-devices-classification-of-the-simple-point-of-care",
-   "summary": "The Food and Drug Administration (FDA) is classifying the simple point-of-care device to directly detect SARS-CoV-2 viral targets from clinical specimens in near-patient settings into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the simple point-of-care device to directly",
-   "published": "2026-06-11",
    "typeHint": "rechtsakt",
    "firstSeen": "2026-07-17T15:30:01.515Z"
   },
@@ -10094,209 +10029,327 @@
    "summary": "Why cybersecurity must be designed into medical devices from the start.",
    "published": "2026-12-07T10:00:00.000Z",
    "firstSeen": "2026-12-07T15:55:56.952Z"
+  },
+  "dg-sante::https://health.ec.europa.eu/latest-updates/updated-eudamed-timeline-december-2026-2026-12-08_en": {
+   "id": "dg-sante::https://health.ec.europa.eu/latest-updates/updated-eudamed-timeline-december-2026-2026-12-08_en",
+   "source": "dg-sante",
+   "title": "Medical devices",
+   "link": "https://health.ec.europa.eu/latest-updates/updated-eudamed-timeline-december-2026-2026-12-08_en",
+   "summary": "Updated Eudamed timeline – December 2026",
+   "published": "2026-12-08T13:54:48.000Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "medtech-europe::https://www.medtecheurope.org/2026/12/08/medtech-europe-welcomes-council-mandate-on-medical-devices-and-in-vitro-diagnostics-regulations-revision/": {
+   "id": "medtech-europe::https://www.medtecheurope.org/2026/12/08/medtech-europe-welcomes-council-mandate-on-medical-devices-and-in-vitro-diagnostics-regulations-revision/",
+   "source": "medtech-europe",
+   "title": "MedTech Europe welcomes Council mandate on Medical Devices and In Vitro Diagnostics Regulations revision",
+   "link": "https://www.medtecheurope.org/2026/12/08/medtech-europe-welcomes-council-mandate-on-medical-devices-and-in-vitro-diagnostics-regulations-revision/",
+   "summary": "Brussels, 8 December 2026 – MedTech Europe welcomes the negotiating mandate (General Approach) adopted today by the Employment, Social Policy, Health and Consumer Affairs Council (EPSCO Health) on the European Commission’s proposal to revise the Medical Devices Regulation (MDR) and In Vitro Diagnostics Regulation (IVDR). With this mandate, the Council has taken an important step […] The post MedTe",
+   "published": "2026-12-08T12:45:25.000Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10555-5/409090254": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10555-5/409090254",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO/FDIS 10555-5:2026-12 - Entwurf",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10555-5/409090254",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-08T15:45:37.133Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-21762/409090416": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-21762/409090416",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO/FDIS 21762:2026-12 - Entwurf",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-21762/409090416",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-08T15:45:37.133Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10524-3/409090617": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10524-3/409090617",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO/FDIS 10524-3:2026-11 - Entwurf",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10524-3/409090617",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-08T15:45:37.133Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
+   "source": "federal-register-fda",
+   "title": "Sunlamp Products; Amendment to Performance Standard",
+   "link": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
+   "summary": "The Food and Drug Administration (FDA, we, or the Agency) is issuing a final rule to amend the electronic product performance standard for sunlamp products and ultraviolet (UV) lamps intended for use in these products. The standard was last substantively amended in 1985, and this action will improve consumer safety by requiring more effective communication about the risks posed by these products. ",
+   "published": "2026-12-08",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/eu-parliament-s-public-health-committee-approves-mdr-and-ivdr-revisions.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/eu-parliament-s-public-health-committee-approves-mdr-and-ivdr-revisions.html",
+   "source": "raps-regulatory-focus",
+   "title": "EU Parliament’s public health committee approves MDR and IVDR revisions",
+   "link": "https://www.raps.org/resource/eu-parliament-s-public-health-committee-approves-mdr-and-ivdr-revisions.html",
+   "summary": "07 Dec 2026 EU Parliament’s public health committee approves MDR and IVDR revisions The European Parliament’s Committee on Public Health (SANT) has proposed revisions of the European Commission’s December 2025 proposal to reform the Medical Devices Regulation (MDR) and the In Vitro Diagnostic Regulation (IVDR). The committee’s proposed revisions largely retain the original proposal but add certain",
+   "published": "2026-12-07T12:00:00.000Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/fda-robotic-medical-device-workshop-focuses-on-safety-and-promise-of-autonomous-teleoperative-capabilities.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/fda-robotic-medical-device-workshop-focuses-on-safety-and-promise-of-autonomous-teleoperative-capabilities.html",
+   "source": "raps-regulatory-focus",
+   "title": "FDA robotic medical device workshop focuses on safety and promise of autonomous, teleoperative capabilities",
+   "link": "https://www.raps.org/resource/fda-robotic-medical-device-workshop-focuses-on-safety-and-promise-of-autonomous-teleoperative-capabilities.html",
+   "summary": "07 Dec 2026 FDA robotic medical device workshop focuses on safety and promise of autonomous, teleoperative capabilities FDA has granted marketing authorization to more than 50 robotic systems, and the autonomous capabilities of robotic medical devices have been “accelerated by developments in multiple fields.\"",
+   "published": "2026-12-07T12:00:00.000Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "bvmed-regulatorik::https://www.bvmed.de/verband/presse/pressemeldungen/bvmed-begruesst-epsco-einigung-zur-mdr-reform-trilog-moeglichst-schnell-abschliessen?pk_campaign=src_RSS": {
+   "id": "bvmed-regulatorik::https://www.bvmed.de/verband/presse/pressemeldungen/bvmed-begruesst-epsco-einigung-zur-mdr-reform-trilog-moeglichst-schnell-abschliessen?pk_campaign=src_RSS",
+   "source": "bvmed-regulatorik",
+   "title": "BVMed begrüßt EPSCO-Einigung zur MDR-Reform: „Trilog möglichst schnell abschließen“",
+   "link": "https://www.bvmed.de/verband/presse/pressemeldungen/bvmed-begruesst-epsco-einigung-zur-mdr-reform-trilog-moeglichst-schnell-abschliessen?pk_campaign=src_RSS",
+   "summary": "Der BVMed hat die Einigung der EU-Gesundheitsminister:innen zur Reform der EU-Medizinprodukte-Verordnung (MDR) als „gutes Signal für die MedTech-Branche“ begrüßt. „Die zügige Fortschreibung des Gesetzgebungsverfahrens unterstreicht die hohe Priorität der MDR-Reform und das gemeinsame Interesse von Kommission, Parlament und Rat an einer raschen Verbesserung des europäischen Rechtsrahmens für Medizi",
+   "published": "2026-12-08T07:37:58.000Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/in-eye-surgery-ucla-spinoff-aims-to-create-a-new-robotics-category/876484/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/in-eye-surgery-ucla-spinoff-aims-to-create-a-new-robotics-category/876484/",
+   "source": "medtech-dive",
+   "title": "In eye surgery, UCLA spinoff aims to create a new robotics category",
+   "link": "https://www.medtechdive.com/news/in-eye-surgery-ucla-spinoff-aims-to-create-a-new-robotics-category/876484/",
+   "summary": "Horizon Surgical Systems will initially target cataract surgery, a frequently performed procedure, with a robot designed to make it safer and more efficient.",
+   "published": "2026-12-08T15:29:00.000Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/roche-investigates-suspected-cyberattack-claimed-by-emerging-group-linked-t/876603/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/roche-investigates-suspected-cyberattack-claimed-by-emerging-group-linked-t/876603/",
+   "source": "medtech-dive",
+   "title": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
+   "link": "https://www.medtechdive.com/news/roche-investigates-suspected-cyberattack-claimed-by-emerging-group-linked-t/876603/",
+   "summary": "Attackers said they stole nearly 3 million patient records spanning 169 gigabytes of data.",
+   "published": "2026-12-08T15:27:00.000Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/boston-scientific-offloads-peripheral-embolization-coils-ahead-of-penumbra/876563/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/boston-scientific-offloads-peripheral-embolization-coils-ahead-of-penumbra/876563/",
+   "source": "medtech-dive",
+   "title": "Boston Scientific offloads peripheral embolization coils ahead of Penumbra buy",
+   "link": "https://www.medtechdive.com/news/boston-scientific-offloads-peripheral-embolization-coils-ahead-of-penumbra/876563/",
+   "summary": "The sale to Merit Medical is contingent upon Boston Scientific’s planned $14.5 billion acquisition of Penumbra, announced in January.",
+   "published": "2026-12-07T16:12:33.000Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/top-surgical-robotics-news-in-the-second-half-of-2026/876506/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/top-surgical-robotics-news-in-the-second-half-of-2026/876506/",
+   "source": "medtech-dive",
+   "title": "Top surgical robotics news in the second half of 2026",
+   "link": "https://www.medtechdive.com/news/top-surgical-robotics-news-in-the-second-half-of-2026/876506/",
+   "summary": "Medtronic and Johnson & Johnson began to roll out soft tissue systems, while Stryker entered the space with an investment in CMR Surgical. Catch up on all the developments in MedTech Dive’s coverage roundup.",
+   "published": "2026-12-07T13:00:00.000Z",
+   "firstSeen": "2026-12-08T15:45:37.133Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
-   "lastNew": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 8
   },
   "team-nb": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
-   "lastError": "Request timed out after 20000ms",
+   "lastError": null,
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": null,
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
-   "lastNew": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-11-17T13:42:31.231Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
-   "fetched": 13
+   "fetched": 14
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
-   "lastNew": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
-   "lastNew": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
-   "lastNew": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
-   "lastNew": "2026-12-04T05:26:12.424Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 235
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
    "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-07T15:55:56.952Z",
-   "lastOk": "2026-12-07T15:55:56.952Z",
-   "lastNew": "2026-12-07T15:55:56.952Z",
+   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 52
   }
@@ -10791,6 +10844,8 @@
     "https://www.dinmedia.de/de/norm/din-en-iso-10322/402424303": "DIN EN ISO 10322:2026-12",
     "https://www.dinmedia.de/de/norm/din-en-iso-15747/402987705": "DIN EN ISO 15747:2026-12",
     "https://www.dinmedia.de/de/technische-regel-entwurf/vdi-5709/405532696": "VDI 5709:2026-12 - Entwurf",
+    "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10555-5/409090254": "ISO/FDIS 10555-5:2026-12 - Entwurf",
+    "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-21762/409090416": "ISO/FDIS 21762:2026-12 - Entwurf",
     "https://www.dinmedia.de/de/norm/pd-iso-tr-22572/408589222": "PD ISO/TR 22572:2026-11-17",
     "https://www.dinmedia.de/de/norm-entwurf/26-30509414-dc/408589966": "26/30509414 DC:2026-11-09 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/oenorm-en-iso-26782/408166686": "OENORM EN ISO 26782:2026-11-01 - Entwurf",
@@ -10807,6 +10862,7 @@
     "https://www.dinmedia.de/de/norm/iso-8536-5/408622044": "ISO 8536-5:2026-11",
     "https://www.dinmedia.de/de/norm-entwurf/iso-dis-8871-2/408868518": "ISO/DIS 8871-2:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm/iso-10328/408061556": "ISO 10328:2026-11",
+    "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10524-3/409090617": "ISO/FDIS 10524-3:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-11040-5/408868996": "ISO/FDIS 11040-5:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm/iso-11117-amd-1/408061846": "ISO 11117 AMD 1:2026-11",
     "https://www.dinmedia.de/de/norm-entwurf/iso-dis-15223-2/408868719": "ISO/DIS 15223-2:2026-11 - Entwurf",
@@ -10825,12 +10881,9 @@
     "https://www.dinmedia.de/de/norm/oenorm-en-iso-80601-2-61/408165245": "OENORM EN ISO 80601-2-61:2026-10-15",
     "https://www.dinmedia.de/de/norm/oenorm-en-iso-80601-2-74/408165363": "OENORM EN ISO 80601-2-74:2026-10-15",
     "https://www.dinmedia.de/de/norm/oenorm-en-iso-80601-2-90/408165259": "OENORM EN ISO 80601-2-90:2026-10-15",
-    "https://www.dinmedia.de/de/norm/oeve-oenorm-en-iso-20417/408165187": "OEVE/OENORM EN ISO 20417:2026-10-15",
-    "https://www.dinmedia.de/de/norm-entwurf/ove-en-iec-60601-2-54/408168194": "OVE EN IEC 60601-2-54:2026-10-15 - Entwurf",
-    "https://www.dinmedia.de/de/norm-entwurf/pr-nf-iso-7206-6/408222710": "PR NF ISO 7206-6:2026-10-14 - Entwurf",
-    "https://www.dinmedia.de/de/norm/bs-iso-5833/408588121": "BS ISO 5833:2026-10-12"
+    "https://www.dinmedia.de/de/norm/oeve-oenorm-en-iso-20417/408165187": "OEVE/OENORM EN ISO 20417:2026-10-15"
    },
-   "textHash": "o2ymi8"
+   "textHash": "nmdrz9"
   }
  }
 }
