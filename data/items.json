@@ -10147,211 +10147,360 @@
    "summary": "Medtronic and Johnson & Johnson began to roll out soft tissue systems, while Stryker entered the space with an investment in CMR Surgical. Catch up on all the developments in MedTech Dive’s coverage roundup.",
    "published": "2026-12-07T13:00:00.000Z",
    "firstSeen": "2026-12-08T15:45:37.133Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oenorm-en-iso-8980-3-a1/409108339": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oenorm-en-iso-8980-3-a1/409108339",
+   "source": "din-medizinprodukte-watch",
+   "title": "OENORM EN ISO 8980-3/A1:2026-12-01",
+   "link": "https://www.dinmedia.de/de/norm/oenorm-en-iso-8980-3-a1/409108339",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-09T18:11:23.379Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oenorm-en-iso-12487/409109244": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oenorm-en-iso-12487/409109244",
+   "source": "din-medizinprodukte-watch",
+   "title": "OENORM EN ISO 12487:2026-12-01",
+   "link": "https://www.dinmedia.de/de/norm/oenorm-en-iso-12487/409109244",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-09T18:11:23.379Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oeve-oenorm-en-301843-2-v2-3-1/409109214": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oeve-oenorm-en-301843-2-v2-3-1/409109214",
+   "source": "din-medizinprodukte-watch",
+   "title": "OEVE/OENORM EN 301843-2 V2.3.1:2026-12-01",
+   "link": "https://www.dinmedia.de/de/norm/oeve-oenorm-en-301843-2-v2-3-1/409109214",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-09T18:11:23.379Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oenorm-en-iso-15747/409111677": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oenorm-en-iso-15747/409111677",
+   "source": "din-medizinprodukte-watch",
+   "title": "OENORM EN ISO 15747:2026-11-15",
+   "link": "https://www.dinmedia.de/de/norm/oenorm-en-iso-15747/409111677",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-09T18:11:23.379Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oenorm-en-18167/409106607": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oenorm-en-18167/409106607",
+   "source": "din-medizinprodukte-watch",
+   "title": "OENORM EN 18167:2026-11-15",
+   "link": "https://www.dinmedia.de/de/norm/oenorm-en-18167/409106607",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-09T18:11:23.379Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oenorm-s-5240-12/409110542": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/oenorm-s-5240-12/409110542",
+   "source": "din-medizinprodukte-watch",
+   "title": "OENORM S 5240-12:2026-11-15",
+   "link": "https://www.dinmedia.de/de/norm/oenorm-s-5240-12/409110542",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-09T18:11:23.379Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Body Temperature Sensing Software",
+   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature",
+   "summary": "The Food and Drug Administration (FDA) is classifying the body temperature sensing software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the body temperature sensing software. We are taking this action because we have determined that classifying the device into class",
+   "published": "2026-12-09",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/09/2026-24983/medical-devices-general-and-plastic-surgery-devices-classification-of-the-electromechanical-system": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/09/2026-24983/medical-devices-general-and-plastic-surgery-devices-classification-of-the-electromechanical-system",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Electromechanical System for Open Microsurgery",
+   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24983/medical-devices-general-and-plastic-surgery-devices-classification-of-the-electromechanical-system",
+   "summary": "The Food and Drug Administration (FDA) is classifying the electromechanical system for open microsurgery into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the electromechanical system for open microsurgery. We are taking this action because we have determined that classif",
+   "published": "2026-12-09",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Orthopedic Devices; Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating",
+   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with",
+   "summary": "The Food and Drug Administration (FDA) is classifying the limb and joint salvage device with quaternary ammonium compound coating into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the limb and joint salvage device with quaternary ammonium compound coating. We are taking t",
+   "published": "2026-12-09",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Ophthalmic Devices; Classification of the Home Monitoring Ophthalmic Imaging Device",
+   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device",
+   "summary": "The Food and Drug Administration (FDA) is classifying the home monitoring ophthalmic imaging device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the home monitoring ophthalmic imaging device. We are taking this action because we have determined that classifying the d",
+   "published": "2026-12-09",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis",
+   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+   "summary": "The Food and Drug Administration (FDA) is classifying the software device to aid in the prediction or diagnosis of sepsis into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the software device to aid in the prediction or diagnosis of sepsis. We are taking this action becau",
+   "published": "2026-12-09",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/ema-spells-out-timeline-for-implementing-pharmaceutical-reform-legislation.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/ema-spells-out-timeline-for-implementing-pharmaceutical-reform-legislation.html",
+   "source": "raps-regulatory-focus",
+   "title": "EMA spells out timeline for implementing pharmaceutical reform legislation",
+   "link": "https://www.raps.org/resource/ema-spells-out-timeline-for-implementing-pharmaceutical-reform-legislation.html",
+   "summary": "08 Dec 2026 EMA spells out timeline for implementing pharmaceutical reform legislation The European Medicines Agency (EMA) released guidance on 8 December explaining the phased implementation of the new pharmaceutical legislation and clarifying various aspects of the new law.",
+   "published": "2026-12-08T12:00:00.000Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/industry-patient-groups-list-guidance-priorities-for-fda-s-device-center.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/industry-patient-groups-list-guidance-priorities-for-fda-s-device-center.html",
+   "source": "raps-regulatory-focus",
+   "title": "Industry, patient groups list guidance priorities for FDA’s device center",
+   "link": "https://www.raps.org/resource/industry-patient-groups-list-guidance-priorities-for-fda-s-device-center.html",
+   "summary": "08 Dec 2026 Industry, patient groups list guidance priorities for FDA’s device center Medtech manufacturers, patient advocacy groups, and others are urging the US Food and Drug Administration (FDA) to prioritize guidance that addresses change protocols, artificial intelligence (AI), cybersecurity, and more.",
+   "published": "2026-12-08T12:00:00.000Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/states-are-writing-their-own-playbook-as-federal-health-ai-rules-remain-mur/876731/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/states-are-writing-their-own-playbook-as-federal-health-ai-rules-remain-mur/876731/",
+   "source": "medtech-dive",
+   "title": "States are writing their own playbook as federal health AI rules remain murky",
+   "link": "https://www.medtechdive.com/news/states-are-writing-their-own-playbook-as-federal-health-ai-rules-remain-mur/876731/",
+   "summary": "Regulatory differences across states are on full display as they each set their own parameters around AI use for chatbot disclosures, ambient scribes and mental health.",
+   "published": "2026-12-09T15:00:00.000Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/fda-names-finalists-for-home-innovation-challenge/876737/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/fda-names-finalists-for-home-innovation-challenge/876737/",
+   "source": "medtech-dive",
+   "title": "FDA names finalists for home innovation challenge",
+   "link": "https://www.medtechdive.com/news/fda-names-finalists-for-home-innovation-challenge/876737/",
+   "summary": "Nine companies, including Abbott and BD, will work to develop home devices that could reduce hospital readmissions.",
+   "published": "2026-12-08T20:27:07.000Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/relief-cardiovascular-raises-62m-for-heart-failure-clinical-trials/876640/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/relief-cardiovascular-raises-62m-for-heart-failure-clinical-trials/876640/",
+   "source": "medtech-dive",
+   "title": "Relief Cardiovascular raises $62M for heart failure clinical trials",
+   "link": "https://www.medtechdive.com/news/relief-cardiovascular-raises-62m-for-heart-failure-clinical-trials/876640/",
+   "summary": "The Series B round follows first-in-human data linking Relief’s device to decongestion of the heart.",
+   "published": "2026-12-08T08:04:31.000Z",
+   "firstSeen": "2026-12-09T18:11:23.379Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 8
   },
   "team-nb": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
    "lastError": null,
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": null,
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
-   "lastNew": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastNew": "2026-12-09T18:11:23.379Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-11-17T13:42:31.231Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
-   "fetched": 14
+   "fetched": 13
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
-   "lastNew": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastNew": "2026-12-09T18:11:23.379Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
-   "lastNew": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastNew": "2026-12-09T18:11:23.379Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 235
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
    "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-08T15:45:37.133Z",
-   "lastOk": "2026-12-08T15:45:37.133Z",
-   "lastNew": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastNew": "2026-12-09T18:11:23.379Z",
    "lastError": null,
-   "fetched": 52
+   "fetched": 51
   }
  },
  "watch": {
@@ -10837,6 +10986,9 @@
     "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-8980-3-a1/390748826": "DIN EN ISO 8980-3/A1:2025-05",
     "https://www.dinmedia.de/de/norm/din-en-iso-8980-3/353305241": "DIN EN ISO 8980-3:2022-10",
     "https://www.dinmedia.de/de/norm/din-en-iso-12487/403359906": "DIN EN ISO 12487:2027-01",
+    "https://www.dinmedia.de/de/norm/oenorm-en-iso-8980-3-a1/409108339": "OENORM EN ISO 8980-3/A1:2026-12-01",
+    "https://www.dinmedia.de/de/norm/oenorm-en-iso-12487/409109244": "OENORM EN ISO 12487:2026-12-01",
+    "https://www.dinmedia.de/de/norm/oeve-oenorm-en-301843-2-v2-3-1/409109214": "OEVE/OENORM EN 301843-2 V2.3.1:2026-12-01",
     "https://www.dinmedia.de/de/norm-entwurf/din-6868-165/406790180": "DIN 6868-165:2026-12 - Entwurf",
     "https://www.dinmedia.de/de/vornorm/din-ts-58194/402020552": "DIN/TS 58194:2026-12",
     "https://www.dinmedia.de/de/norm/din-en-18167/402420919": "DIN EN 18167:2026-12",
@@ -10847,6 +10999,9 @@
     "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10555-5/409090254": "ISO/FDIS 10555-5:2026-12 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-21762/409090416": "ISO/FDIS 21762:2026-12 - Entwurf",
     "https://www.dinmedia.de/de/norm/pd-iso-tr-22572/408589222": "PD ISO/TR 22572:2026-11-17",
+    "https://www.dinmedia.de/de/norm/oenorm-en-iso-15747/409111677": "OENORM EN ISO 15747:2026-11-15",
+    "https://www.dinmedia.de/de/norm/oenorm-en-18167/409106607": "OENORM EN 18167:2026-11-15",
+    "https://www.dinmedia.de/de/norm/oenorm-s-5240-12/409110542": "OENORM S 5240-12:2026-11-15",
     "https://www.dinmedia.de/de/norm-entwurf/26-30509414-dc/408589966": "26/30509414 DC:2026-11-09 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/oenorm-en-iso-26782/408166686": "OENORM EN ISO 26782:2026-11-01 - Entwurf",
     "https://www.dinmedia.de/de/norm/ove-en-iec-60601-2-57/408169418": "OVE EN IEC 60601-2-57:2026-11-01",
@@ -10874,16 +11029,9 @@
     "https://www.dinmedia.de/de/norm/nf-en-iec-60601-2-28-a1/408221447": "NF EN IEC 60601-2-28/A1:2026-10-23",
     "https://www.dinmedia.de/de/norm/abnt-nbr-iso-6631/408069368": "ABNT NBR ISO 6631:2026-10-22",
     "https://www.dinmedia.de/de/norm/abnt-nbr-iso-11986/408069206": "ABNT NBR ISO 11986:2026-10-22",
-    "https://www.dinmedia.de/de/norm/abnt-nbr-iso-11987/408069223": "ABNT NBR ISO 11987:2026-10-22",
-    "https://www.dinmedia.de/de/norm/abnt-nbr-iso-80369-1/408069257": "ABNT NBR ISO 80369-1:2026-10-22",
-    "https://www.dinmedia.de/de/norm-entwurf/oenorm-en-iso-5359/408166751": "OENORM EN ISO 5359:2026-10-15 - Entwurf",
-    "https://www.dinmedia.de/de/norm/oenorm-en-iso-10322/408165380": "OENORM EN ISO 10322:2026-10-15",
-    "https://www.dinmedia.de/de/norm/oenorm-en-iso-80601-2-61/408165245": "OENORM EN ISO 80601-2-61:2026-10-15",
-    "https://www.dinmedia.de/de/norm/oenorm-en-iso-80601-2-74/408165363": "OENORM EN ISO 80601-2-74:2026-10-15",
-    "https://www.dinmedia.de/de/norm/oenorm-en-iso-80601-2-90/408165259": "OENORM EN ISO 80601-2-90:2026-10-15",
-    "https://www.dinmedia.de/de/norm/oeve-oenorm-en-iso-20417/408165187": "OEVE/OENORM EN ISO 20417:2026-10-15"
+    "https://www.dinmedia.de/de/norm/abnt-nbr-iso-11987/408069223": "ABNT NBR ISO 11987:2026-10-22"
    },
-   "textHash": "nmdrz9"
+   "textHash": "9bscat"
   }
  }
 }
