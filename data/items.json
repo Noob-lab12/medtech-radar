@@ -10296,211 +10296,319 @@
    "summary": "The Series B round follows first-in-human data linking Relief’s device to decongestion of the heart.",
    "published": "2026-12-08T08:04:31.000Z",
    "firstSeen": "2026-12-09T18:11:23.379Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/din-en-iso-12487/386661649": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/din-en-iso-12487/386661649",
+   "source": "din-medizinprodukte-watch",
+   "title": "DIN EN ISO 12487:2025-01",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-12487/386661649",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-11T21:11:32.491Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "mhra-news::https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements": {
+   "id": "mhra-news::https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+   "source": "mhra-news",
+   "title": "MHRA seeks views on software and AI medical devices improvements",
+   "link": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+   "summary": "Draft guidance on Predetermined Change Control Plans marks first commitment delivered following Government’s response to National Commission&#39;s recommendations.",
+   "published": "2026-12-11T10:01:47.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/eu-report-urges-better-soho-regulatory-coordination.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/eu-report-urges-better-soho-regulatory-coordination.html",
+   "source": "raps-regulatory-focus",
+   "title": "EU report urges better SoHO regulatory coordination",
+   "link": "https://www.raps.org/resource/eu-report-urges-better-soho-regulatory-coordination.html",
+   "summary": "10 Dec 2026 EU report urges better SoHO regulatory coordination The European Commission has published a report outlining some of the regulatory challenges in bringing substances of human origin (SoHO) to market when the products intersect with multiple regulatory frameworks, including those governing other medicinal products. The report states that there is already a legal framework for regulatory",
+   "published": "2026-12-10T12:00:00.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/cder-warning-letters-hit-decade-high.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/cder-warning-letters-hit-decade-high.html",
+   "source": "raps-regulatory-focus",
+   "title": "CDER warning letters hit decade high",
+   "link": "https://www.raps.org/resource/cder-warning-letters-hit-decade-high.html",
+   "summary": "10 Dec 2026 CDER warning letters hit decade high The US Food and Drug Administration (FDA) Center for Drug Evaluation and Research (CDER) issued 318 warning letters across various compliance sectors in fiscal year 2026, Jill Furman, the director of the CDER Office of Compliance, said at the 2026 Enforcement Conference hosted by the Food and Drug Law Institute (FDLI).",
+   "published": "2026-12-10T12:00:00.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/fda-prioritizes-reviews-of-us-made-generics.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/fda-prioritizes-reviews-of-us-made-generics.html",
+   "source": "raps-regulatory-focus",
+   "title": "FDA prioritizes reviews of US-made generics",
+   "link": "https://www.raps.org/resource/fda-prioritizes-reviews-of-us-made-generics.html",
+   "summary": "10 Dec 2026 FDA prioritizes reviews of US-made generics The US Food and Drug Administration (FDA) will now prioritize reviews for generic drug manufacturers that base their operations and test their products in the US. This change was reflected in a revised internal policy aimed at encouraging manufacturers to establish their operations domestically.",
+   "published": "2026-12-10T12:00:00.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
+   "source": "medtech-dive",
+   "title": "Stryker wins FDA clearance for intravascular lithotripsy system",
+   "link": "https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
+   "summary": "The 510(k) clearance would give Stryker more options for treating calcified lesions in arterial disease.",
+   "published": "2026-12-11T16:34:01.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/cfos-report-a-lack-of-control-over-agentic-ai-related-costs/876828/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/cfos-report-a-lack-of-control-over-agentic-ai-related-costs/876828/",
+   "source": "medtech-dive",
+   "title": "CFOs report a lack of control over agentic AI-related costs",
+   "link": "https://www.medtechdive.com/news/cfos-report-a-lack-of-control-over-agentic-ai-related-costs/876828/",
+   "summary": "Long-term reliance on human oversight of autonomous agents may not be sustainable as deployments multiply, a Bain & Co. report suggests.",
+   "published": "2026-12-11T15:03:00.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877045/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877045/",
+   "source": "medtech-dive",
+   "title": "Labcorp partners with OpenAI to integrate test results into ChatGPT",
+   "link": "https://www.medtechdive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877045/",
+   "summary": "Users can connect their lab results to ChatGPT to inform conversations with the AI model.",
+   "published": "2026-12-11T10:00:14.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/startup-looks-to-make-the-cologuard-of-breast-cancer/876959/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/startup-looks-to-make-the-cologuard-of-breast-cancer/876959/",
+   "source": "medtech-dive",
+   "title": "Startup looks to make the Cologuard of breast cancer",
+   "link": "https://www.medtechdive.com/news/startup-looks-to-make-the-cologuard-of-breast-cancer/876959/",
+   "summary": "Feminai is developing a disposable patch to replace at-home breast exams, which the company hopes could be used as a screening tool.",
+   "published": "2026-12-10T15:29:56.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/kaon-raises-265m-to-decode-brain-signals-and-restore-communication/876920/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/kaon-raises-265m-to-decode-brain-signals-and-restore-communication/876920/",
+   "source": "medtech-dive",
+   "title": "Kaon raises $265M to decode brain signals and restore communication",
+   "link": "https://www.medtechdive.com/news/kaon-raises-265m-to-decode-brain-signals-and-restore-communication/876920/",
+   "summary": "The startup is building on studies that enabled people living with paralysis to communicate.",
+   "published": "2026-12-10T10:37:23.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/",
+   "source": "medtech-dive",
+   "title": "Oura joins ARPA-H project using AI for heart disease",
+   "link": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/",
+   "summary": "Oura’s smart rings will be used to study how wearable data can support people living with heart failure.",
+   "published": "2026-12-09T18:49:16.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/medtronic-leads-38m-investment-in-heart-failure-startup-berlin-heals/876783/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/medtronic-leads-38m-investment-in-heart-failure-startup-berlin-heals/876783/",
+   "source": "medtech-dive",
+   "title": "Medtronic leads $38M investment in heart failure startup Berlin Heals",
+   "link": "https://www.medtechdive.com/news/medtronic-leads-38m-investment-in-heart-failure-startup-berlin-heals/876783/",
+   "summary": "Berlin Heals will use the money to advance development of its cardiac microcurrent therapy for heart failure.",
+   "published": "2026-12-09T07:39:36.000Z",
+   "firstSeen": "2026-12-11T21:11:32.491Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": null,
    "lastError": null,
-   "fetched": 8
+   "fetched": 11
   },
   "team-nb": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
    "lastError": null,
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": null,
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-12-09T18:11:23.379Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
-   "lastNew": "2026-11-17T13:42:31.231Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastNew": "2026-12-11T21:11:32.491Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
-   "fetched": 13
+   "fetched": 15
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
-   "lastNew": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastNew": "2026-12-11T21:11:32.491Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
-   "lastNew": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastNew": "2026-12-11T21:11:32.491Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 235
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
    "lastNew": "2026-12-06T13:48:22.473Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-09T18:11:23.379Z",
-   "lastOk": "2026-12-09T18:11:23.379Z",
-   "lastNew": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastNew": "2026-12-11T21:11:32.491Z",
    "lastError": null,
-   "fetched": 51
+   "fetched": 52
   }
  },
  "watch": {
@@ -10986,6 +11094,7 @@
     "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-8980-3-a1/390748826": "DIN EN ISO 8980-3/A1:2025-05",
     "https://www.dinmedia.de/de/norm/din-en-iso-8980-3/353305241": "DIN EN ISO 8980-3:2022-10",
     "https://www.dinmedia.de/de/norm/din-en-iso-12487/403359906": "DIN EN ISO 12487:2027-01",
+    "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-12487/386661649": "DIN EN ISO 12487:2025-01",
     "https://www.dinmedia.de/de/norm/oenorm-en-iso-8980-3-a1/409108339": "OENORM EN ISO 8980-3/A1:2026-12-01",
     "https://www.dinmedia.de/de/norm/oenorm-en-iso-12487/409109244": "OENORM EN ISO 12487:2026-12-01",
     "https://www.dinmedia.de/de/norm/oeve-oenorm-en-301843-2-v2-3-1/409109214": "OEVE/OENORM EN 301843-2 V2.3.1:2026-12-01",
@@ -11031,7 +11140,7 @@
     "https://www.dinmedia.de/de/norm/abnt-nbr-iso-11986/408069206": "ABNT NBR ISO 11986:2026-10-22",
     "https://www.dinmedia.de/de/norm/abnt-nbr-iso-11987/408069223": "ABNT NBR ISO 11987:2026-10-22"
    },
-   "textHash": "9bscat"
+   "textHash": "1ukl72e"
   }
  }
 }
