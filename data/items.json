@@ -192,18 +192,6 @@
    "published": "2026-06-17T07:36:10.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
-  "dg-sante::https://health.ec.europa.eu/latest-updates/upcoming-webinar-about-new-sscp-functionality-eudamed-2-july-2026-1000-1600-cest-2026-06-16_en": {
-   "id": "dg-sante::https://health.ec.europa.eu/latest-updates/upcoming-webinar-about-new-sscp-functionality-eudamed-2-july-2026-1000-1600-cest-2026-06-16_en",
-   "source": "dg-sante",
-   "sourceName": "EU-Kommission – DG SANTE Newsroom",
-   "category": "EU",
-   "lang": "en",
-   "title": "Medical devices",
-   "link": "https://health.ec.europa.eu/latest-updates/upcoming-webinar-about-new-sscp-functionality-eudamed-2-july-2026-1000-1600-cest-2026-06-16_en",
-   "summary": "Upcoming webinar about new SS(C)P functionality in EUDAMED - 2 July 2026, 10:00-16:00 CEST",
-   "published": "2026-06-16T15:04:13.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
   "team-nb::https://www.team-nb.org/team-nb-2nd-eu-regulations-discussion-day-2026-november-6th/": {
    "id": "team-nb::https://www.team-nb.org/team-nb-2nd-eu-regulations-discussion-day-2026-november-6th/",
    "source": "team-nb",
@@ -276,18 +264,6 @@
    "published": "2026-06-18T07:40:59.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
-  "team-nb::https://www.team-nb.org/micro-and-small-manufacturers-supported-by-team-nb/": {
-   "id": "team-nb::https://www.team-nb.org/micro-and-small-manufacturers-supported-by-team-nb/",
-   "source": "team-nb",
-   "sourceName": "Team-NB (Benannte Stellen)",
-   "category": "EU",
-   "lang": "en",
-   "title": "Micro and small manufacturers supported by Team-NB",
-   "link": "https://www.team-nb.org/micro-and-small-manufacturers-supported-by-team-nb/",
-   "summary": "Notified bodies fully support the objective of strengthening the position of micro and small manufacturers within the European regulatory framework and ensuring continued patient access to safe and effective medical technologies. Team NB will continue to support SMEs through good value training to help them understand QMS/TD expectations. That said, it is [...] L’article Micro and small manufactur",
-   "published": "2026-06-16T14:46:52.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
   "bfarm-medizinprodukte::https://www.bfarm.de/SharedDocs/Risikoinformationen/Medizinprodukte/DE/Brustimplantate_ALCL_FDA.html": {
    "id": "bfarm-medizinprodukte::https://www.bfarm.de/SharedDocs/Risikoinformationen/Medizinprodukte/DE/Brustimplantate_ALCL_FDA.html",
    "source": "bfarm-medizinprodukte",
@@ -322,18 +298,6 @@
    "link": "https://www.bfarm.de/SharedDocs/Pressemitteilungen/DE/2026/pm06-2026.html",
    "summary": "Pressemitteilung Nr. 6/26 vom 25.06.2026",
    "published": "2026-06-25T07:00:00.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
-  "bfarm-presse::https://www.bfarm.de/SharedDocs/Pressemitteilungen/DE/2026/pm05-2026.html": {
-   "id": "bfarm-presse::https://www.bfarm.de/SharedDocs/Pressemitteilungen/DE/2026/pm05-2026.html",
-   "source": "bfarm-presse",
-   "sourceName": "BfArM – Pressemitteilungen",
-   "category": "Deutschland",
-   "lang": "de",
-   "title": "Jahresbericht 2025: Immer mehr Menschen dokumentieren ihre Entscheidung im Organspende-Register",
-   "link": "https://www.bfarm.de/SharedDocs/Pressemitteilungen/DE/2026/pm05-2026.html",
-   "summary": "Pressemitteilung Nr. 5/26 vom 16.06.2026",
-   "published": "2026-06-16T07:00:00.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
   "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/pegunigalsidase_alfa-aerzte.html": {
@@ -442,30 +406,6 @@
    "link": "https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/a-f/epinephrin-fastjekt-aerzte.html",
    "summary": "Epinephrin - Fastjekt - Information für Ärzte",
    "published": "2026-06-22T22:00:00.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
-  "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/nirogacestat-ogsiveo-patienten.html": {
-   "id": "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/nirogacestat-ogsiveo-patienten.html",
-   "source": "bfarm-pharmakovigilanz",
-   "sourceName": "BfArM – Pharmakovigilanz",
-   "category": "Deutschland",
-   "lang": "de",
-   "title": "Patientenkarte",
-   "link": "https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/nirogacestat-ogsiveo-patienten.html",
-   "summary": "Nirogacestat - Ogsiveo - Information für Patienten",
-   "published": "2026-06-15T12:35:00.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
-  "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/nirogacestat-ogsiveo-arzt.html": {
-   "id": "bfarm-pharmakovigilanz::https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/nirogacestat-ogsiveo-arzt.html",
-   "source": "bfarm-pharmakovigilanz",
-   "sourceName": "BfArM – Pharmakovigilanz",
-   "category": "Deutschland",
-   "lang": "de",
-   "title": "Leitfaden",
-   "link": "https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Pharmakovigilanz/Risikoinformationen/EducationMaterial/Anlagen/m-r/nirogacestat-ogsiveo-arzt.html",
-   "summary": "Nirogacestat - Ogsiveo - Information für Ärzte",
-   "published": "2026-06-15T12:31:00.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
   "johner-blog::https://www.johner-institut.de/blog/regulatory-affairs/regulatorische-anforderungen-an-medizinprodukte-mit-machine-learning/": {
@@ -1549,15 +1489,6 @@
    "link": "https://www.bvmed.de/themen/recht/bvmed-rechtssymposium-2026-am-nachmittag-mdr-digitalrecht-werberecht-und-vergaberecht-im-fokus?pk_campaign=src_RSS",
    "summary": "Am Vormittag hatte sich das 21. BVMed-Symposium zum Medizinprodukterecht in Berlin mit dem Bericht aus dem Bundesgesundheitsministerium (BMG) und dem aktuellen Stand der MDR-Revision befasst. Nach der Mittagspause widmete sich das 21. BVMed-Symposium zum Medizinprodukterecht in Berlin gleich fünf großen Themenkomplexen: der Streitbeilegung unter der MDR, den rechtlichen Anforderungen an Medizinpro",
    "published": "2026-06-18T08:30:28.000Z",
-   "firstSeen": "2026-07-19T15:27:10.268Z"
-  },
-  "bvmed-regulatorik::https://www.bvmed.de/verband/presse/pressemeldungen/bmg-zu-mdr-reform-und-medtech-strategie-wir-brauchen-einen-schnelleren-zugang-zu-innovationen?pk_campaign=src_RSS": {
-   "id": "bvmed-regulatorik::https://www.bvmed.de/verband/presse/pressemeldungen/bmg-zu-mdr-reform-und-medtech-strategie-wir-brauchen-einen-schnelleren-zugang-zu-innovationen?pk_campaign=src_RSS",
-   "source": "bvmed-regulatorik",
-   "title": "BMG auf dem BVMed-Rechtssymposium zu MDR-Reform und MedTech-Strategie: „Wir brauchen einen schnelleren Zugang zu Innovationen“",
-   "link": "https://www.bvmed.de/verband/presse/pressemeldungen/bmg-zu-mdr-reform-und-medtech-strategie-wir-brauchen-einen-schnelleren-zugang-zu-innovationen?pk_campaign=src_RSS",
-   "summary": "Die Bundesregierung setzt sich bei der Reform der EU-Medizinprodukte-Verordnung (MDR) für einen schnelleren Zugang zu Innovationen und Medizinprodukten zur Behandlung seltener Erkrankungen ein. Das sagte Dr. Jana Knauer vom Bundesgesundheitsministerium (BMG) auf dem BVMed-Rechtssymposium in Berlin.",
-   "published": "2026-06-16T10:27:27.000Z",
    "firstSeen": "2026-07-19T15:27:10.268Z"
   },
   "medical-design-outsourcing::https://www.medicaldesignandoutsourcing.com/why-microbot-medical-thinks-it-can-win-the-stroke-telesurgery-race/": {
@@ -6900,15 +6831,6 @@
    "published": "2026-06-25T07:00:00.000Z",
    "firstSeen": "2026-10-22T09:31:43.082Z"
   },
-  "bfarm-presse::https://www.pharmnet-bund.de/SharedDocs/Pressemitteilungen/DE/2026/pm05-2026.html": {
-   "id": "bfarm-presse::https://www.pharmnet-bund.de/SharedDocs/Pressemitteilungen/DE/2026/pm05-2026.html",
-   "source": "bfarm-presse",
-   "title": "Jahresbericht 2025: Immer mehr Menschen dokumentieren ihre Entscheidung im Organspende-Register",
-   "link": "https://www.pharmnet-bund.de/SharedDocs/Pressemitteilungen/DE/2026/pm05-2026.html",
-   "summary": "Pressemitteilung Nr. 5/26 vom 16.06.2026",
-   "published": "2026-06-16T07:00:00.000Z",
-   "firstSeen": "2026-10-22T09:31:43.082Z"
-  },
   "din-medizinprodukte-watch::https://www.dinmedia.de/de/technische-regel-entwurf/vdi-5709/405532696": {
    "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/technische-regel-entwurf/vdi-5709/405532696",
    "source": "din-medizinprodukte-watch",
@@ -10404,209 +10326,245 @@
    "summary": "Berlin Heals will use the money to advance development of its cardiac microcurrent therapy for heart failure.",
    "published": "2026-12-09T07:39:36.000Z",
    "firstSeen": "2026-12-11T21:11:32.491Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/din-en-iso-11979-3/409277481": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/din-en-iso-11979-3/409277481",
+   "source": "din-medizinprodukte-watch",
+   "title": "DIN EN ISO 11979-3:2027-02 - Entwurf",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-11979-3/409277481",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-13T19:20:38.342Z",
+   "firstSeen": "2026-12-13T19:20:38.342Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/technische-regel/ral-gz-117/409182729": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/technische-regel/ral-gz-117/409182729",
+   "source": "din-medizinprodukte-watch",
+   "title": "RAL-GZ 117:2026-11",
+   "link": "https://www.dinmedia.de/de/technische-regel/ral-gz-117/409182729",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-13T19:20:38.342Z",
+   "firstSeen": "2026-12-13T19:20:38.342Z"
+  },
+  "emergo-news-watch::change::cmpsp0": {
+   "id": "emergo-news-watch::change::cmpsp0",
+   "source": "emergo-news-watch",
+   "title": "Seiteninhalt geändert: Emergo by UL – News (Überwachung)",
+   "link": "https://www.emergobyul.com/news",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-12-13T19:20:38.342Z",
+   "firstSeen": "2026-12-13T19:20:38.342Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/fda-broadens-device-enforcement-beyond-individual-facilities.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/fda-broadens-device-enforcement-beyond-individual-facilities.html",
+   "source": "raps-regulatory-focus",
+   "title": "FDA broadens device enforcement beyond individual facilities",
+   "link": "https://www.raps.org/resource/fda-broadens-device-enforcement-beyond-individual-facilities.html",
+   "summary": "11 Dec 2026 FDA broadens device enforcement beyond individual facilities Addressing “systemic noncompliance,” rather than individual site issues, is a new focus of the US Food and Drug Administration (FDA) Center for Devices and Radiological Health, said Keisha Thomas, associate director of the CDRH Office of Product Evaluation and Quality, 10 December at the 2026 Enforcement Conference hosted by ",
+   "published": "2026-12-11T12:00:00.000Z",
+   "firstSeen": "2026-12-13T19:20:38.342Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 11
   },
   "team-nb": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
    "lastError": null,
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": null,
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-09T18:11:23.379Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-11T21:11:32.491Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
    "fetched": 15
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
-   "lastNew": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
+   "lastNew": "2026-12-13T19:20:38.342Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-11T21:11:32.491Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 235
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
-   "lastNew": "2026-12-06T13:48:22.473Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
+   "lastNew": "2026-12-13T19:20:38.342Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-11T21:11:32.491Z",
-   "lastOk": "2026-12-11T21:11:32.491Z",
-   "lastNew": "2026-12-11T21:11:32.491Z",
+   "lastAttempt": "2026-12-13T19:20:38.342Z",
+   "lastOk": "2026-12-13T19:20:38.342Z",
+   "lastNew": "2026-12-13T19:20:38.342Z",
    "lastError": null,
    "fetched": 52
   }
@@ -11070,7 +11028,7 @@
     "https://www.emergobyul.com/resources/ivdr-resource-center": "IVDR Resource Center",
     "https://www.emergobyul.com/resources/latam-resource-center": "LATAM Resource Center",
     "https://www.emergobyul.com/resources/asia-resource-center": "Asia Resource Center",
-    "https://www.emergobyul.com/news/how-mfdss-new-clinical-evaluation-framework-may-streamline-market-entry": "new Regulatory Update Dec 4, 2026 How MFDS’s New Clinical Evaluation Framework May Streamline Market Entry Explore South Korea&#039;s new MFDS clinical evaluation report requirements and how existing ",
+    "https://www.emergobyul.com/news/how-mfdss-new-clinical-evaluation-framework-may-streamline-market-entry": "Regulatory Update Dec 4, 2026 How MFDS’s New Clinical Evaluation Framework May Streamline Market Entry Explore South Korea&#039;s new MFDS clinical evaluation report requirements and how existing clin",
     "https://www.emergobyul.com/news/qsit-qmsr-how-fda-medical-device-inspections-have-changed": "Regulatory Update Nov 25, 2026 From QSIT to QMSR: How FDA Medical Device Inspections Have Changed Explore how FDA medical device inspections have changed under the QMSR, including risk-based inspectio",
     "https://www.emergobyul.com/news/fdas-qmsr-town-hall-and-new-medical-device-inspection-program": "Regulatory Update Nov 5, 2026 FDA’s QMSR Town Hall and the New Medical Device Inspection Program Explore the FDA’s QMSR inspection program, including its risk-based approach, inspection models and key",
     "https://www.emergobyul.com/news/confirmation-indefinite-recognition-ce-marked-medical-devices-great-britain": "Regulatory Update Oct 28, 2026 Confirmation of Indefinite Recognition of CE Marked Medical Devices in Great Britain The MHRA confirms indefinite CE marking recognition in Great Britain and extends acc",
@@ -11083,10 +11041,11 @@
     "https://www.emergobyul.com/news/switzerland-outlines-timeline-reliance-us-fda-medical-device-authorizations": "Regulatory Update Oct 9, 2026 Switzerland Outlines Timeline for Reliance on US FDA Medical Device Authorizations Switzerland outlines next steps toward a regulatory reliance mechanism for FDA-authoriz",
     "https://www.emergobyul.com/news/bringing-medical-device-us-market-perspectives-and-considerations": "Insights Oct 1, 2026 Bringing a Medical Device to the US Market: Perspectives and Considerations Explore key FDA requirements, regulatory pathways and common challenges for bringing a medical device t"
    },
-   "textHash": "1ho8fn6"
+   "textHash": "cmpsp0"
   },
   "din-medizinprodukte-watch": {
    "links": {
+    "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-11979-3/409277481": "DIN EN ISO 11979-3:2027-02 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/din-6854/407828197": "DIN 6854:2027-01 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/din-6868-168/406790312": "DIN 6868-168:2027-01 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-8871-2/407999595": "DIN EN ISO 8871-2:2027-01 - Entwurf",
@@ -11122,6 +11081,7 @@
     "https://www.dinmedia.de/de/norm/din-en-iso-11608-3/402424352": "DIN EN ISO 11608-3:2026-11",
     "https://www.dinmedia.de/de/norm/din-en-iso-16571/402770108": "DIN EN ISO 16571:2026-11",
     "https://www.dinmedia.de/de/norm-entwurf/din-en-iso-26782/406858590": "DIN EN ISO 26782:2026-11 - Entwurf",
+    "https://www.dinmedia.de/de/technische-regel/ral-gz-117/409182729": "RAL-GZ 117:2026-11",
     "https://www.dinmedia.de/de/norm-entwurf/iso-dis-7206-1/408394962": "ISO/DIS 7206-1:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm/iso-8536-5/408622044": "ISO 8536-5:2026-11",
     "https://www.dinmedia.de/de/norm-entwurf/iso-dis-8871-2/408868518": "ISO/DIS 8871-2:2026-11 - Entwurf",
@@ -11136,11 +11096,9 @@
     "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-80601-2-56/408395075": "ISO/FDIS 80601-2-56:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/26-30574274-dc/408595616": "26/30574274 DC:2026-10-30 - Entwurf",
     "https://www.dinmedia.de/de/norm/nf-en-iec-60601-2-28-a1/408221447": "NF EN IEC 60601-2-28/A1:2026-10-23",
-    "https://www.dinmedia.de/de/norm/abnt-nbr-iso-6631/408069368": "ABNT NBR ISO 6631:2026-10-22",
-    "https://www.dinmedia.de/de/norm/abnt-nbr-iso-11986/408069206": "ABNT NBR ISO 11986:2026-10-22",
-    "https://www.dinmedia.de/de/norm/abnt-nbr-iso-11987/408069223": "ABNT NBR ISO 11987:2026-10-22"
+    "https://www.dinmedia.de/de/norm/abnt-nbr-iso-6631/408069368": "ABNT NBR ISO 6631:2026-10-22"
    },
-   "textHash": "1ukl72e"
+   "textHash": "1s33td"
   }
  }
 }
