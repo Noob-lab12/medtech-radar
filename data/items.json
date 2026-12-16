@@ -10339,209 +10339,299 @@
    "summary": "The $380 million deal expands Medtronic’s portfolio of treatments for carotid artery disease and is the latest in a series of investments aimed at strengthening core business lines.",
    "published": "2026-12-14T16:34:29.000Z",
    "firstSeen": "2026-12-16T00:36:16.411Z"
+  },
+  "medtech-europe::https://www.medtecheurope.org/2026/12/16/what-the-trilogues-must-deliver-for-patients-and-innovators/": {
+   "id": "medtech-europe::https://www.medtecheurope.org/2026/12/16/what-the-trilogues-must-deliver-for-patients-and-innovators/",
+   "source": "medtech-europe",
+   "title": "What the trilogues must deliver for patients and innovators",
+   "link": "https://www.medtecheurope.org/2026/12/16/what-the-trilogues-must-deliver-for-patients-and-innovators/",
+   "summary": "Brussels, 16 December 2026 – Following the 8 December 2026 Employment, Social Policy, Health and Consumer Affairs Council’s (EPSCO Health) adoption of its General Approach, today’s vote on the European Parliament’s negotiating mandate marks a significant milestone in advancing the revision of the Medical Devices Regulation (MDR) and the In Vitro Diagnostic Medical Devices Regulation […] The post W",
+   "published": "2026-12-16T14:40:41.000Z",
+   "firstSeen": "2026-12-16T15:31:19.534Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/iso-8637-1/409345237": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/iso-8637-1/409345237",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO 8637-1:2026-12",
+   "link": "https://www.dinmedia.de/de/norm/iso-8637-1/409345237",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-16T15:31:19.534Z",
+   "firstSeen": "2026-12-16T15:31:19.534Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/iso-8637-2/409345177": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/iso-8637-2/409345177",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO 8637-2:2026-12",
+   "link": "https://www.dinmedia.de/de/norm/iso-8637-2/409345177",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-16T15:31:19.534Z",
+   "firstSeen": "2026-12-16T15:31:19.534Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/iso-8637-3/409345226": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm/iso-8637-3/409345226",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO 8637-3:2026-12",
+   "link": "https://www.dinmedia.de/de/norm/iso-8637-3/409345226",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-16T15:31:19.534Z",
+   "firstSeen": "2026-12-16T15:31:19.534Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-13404-1/409344379": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-13404-1/409344379",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO/FDIS 13404-1:2026-12 - Entwurf",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-13404-1/409344379",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-16T15:31:19.534Z",
+   "firstSeen": "2026-12-16T15:31:19.534Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-18369-1/409344225": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-18369-1/409344225",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO/FDIS 18369-1:2026-12 - Entwurf",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-18369-1/409344225",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-16T15:31:19.534Z",
+   "firstSeen": "2026-12-16T15:31:19.534Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-21063/409344449": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/norm-entwurf/iso-fdis-21063/409344449",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO/FDIS 21063:2026-12 - Entwurf",
+   "link": "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-21063/409344449",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-16T15:31:19.534Z",
+   "firstSeen": "2026-12-16T15:31:19.534Z"
+  },
+  "din-medizinprodukte-watch::https://www.dinmedia.de/de/vornorm-entwurf/iso-dts-24172/409344501": {
+   "id": "din-medizinprodukte-watch::https://www.dinmedia.de/de/vornorm-entwurf/iso-dts-24172/409344501",
+   "source": "din-medizinprodukte-watch",
+   "title": "ISO/DTS 24172:2026-12 - Entwurf",
+   "link": "https://www.dinmedia.de/de/vornorm-entwurf/iso-dts-24172/409344501",
+   "summary": "Neu verlinkt auf: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "published": "2026-12-16T15:31:19.534Z",
+   "firstSeen": "2026-12-16T15:31:19.534Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved",
+   "source": "federal-register-fda",
+   "title": "Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators; Guidance for Industry and Food and Drug Administration Staff; Availability",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved",
+   "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators.\" This guidance document provides a compliance policy for and information about certain devices regulated under the Federal Food, Drug, and Cosmetic Act (FD&C Act), specifically:",
+   "published": "2026-12-16",
+   "firstSeen": "2026-12-16T15:31:19.534Z"
+  },
+  "bvmed-regulatorik::https://www.bvmed.de/verband/presse/pressemeldungen/bvmed-eu-parlament-setzt-starkes-signal-zur-mdr-reform?pk_campaign=src_RSS": {
+   "id": "bvmed-regulatorik::https://www.bvmed.de/verband/presse/pressemeldungen/bvmed-eu-parlament-setzt-starkes-signal-zur-mdr-reform?pk_campaign=src_RSS",
+   "source": "bvmed-regulatorik",
+   "title": "BVMed: EU-Parlament setzt starkes Signal zur MDR-Reform",
+   "link": "https://www.bvmed.de/verband/presse/pressemeldungen/bvmed-eu-parlament-setzt-starkes-signal-zur-mdr-reform?pk_campaign=src_RSS",
+   "summary": "Der Trilog zur Reform der EU-Medizinprodukte-Verordnung (MDR) kann starten. Der BVMed begrüßt das Votum des Europäischen Parlaments zur MDR-Weiterentwicklung. „Das ist ein starkes Signal zur Entbürokratisierung und Verbesserung des regulatorischen Rahmens der MedTech-Branche nur ein Jahr nach Vorlage des Kommissionsvorschlags“, so BVMed-Regulatory-Experte Christopher Kipp.",
+   "published": "2026-12-16T09:00:00.000Z",
+   "firstSeen": "2026-12-16T15:31:19.534Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": null,
    "lastError": null,
-   "fetched": 14
+   "fetched": 15
   },
   "team-nb": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-14T21:21:20.395Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
    "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
-   "lastError": "Status code 403",
+   "lastError": "read ECONNRESET",
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
    "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": "Status code 403",
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
-   "lastNew": "2026-12-09T18:11:23.379Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastNew": "2026-12-16T15:31:19.534Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-14T21:21:20.395Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
    "fetched": 16
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-16T00:36:16.411Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-16T00:36:16.411Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
-   "lastNew": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastNew": "2026-12-16T15:31:19.534Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
-   "lastNew": "2026-12-08T15:45:37.133Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastNew": "2026-12-16T15:31:19.534Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 235
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-16T00:36:16.411Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
    "lastNew": "2026-12-13T19:20:38.342Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-16T00:36:16.411Z",
-   "lastOk": "2026-12-16T00:36:16.411Z",
-   "lastNew": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastNew": "2026-12-16T15:31:19.534Z",
    "lastError": null,
    "fetched": 52
   }
@@ -11042,8 +11132,15 @@
     "https://www.dinmedia.de/de/norm/din-en-iso-10322/402424303": "DIN EN ISO 10322:2026-12",
     "https://www.dinmedia.de/de/norm/din-en-iso-15747/402987705": "DIN EN ISO 15747:2026-12",
     "https://www.dinmedia.de/de/technische-regel-entwurf/vdi-5709/405532696": "VDI 5709:2026-12 - Entwurf",
+    "https://www.dinmedia.de/de/norm/iso-8637-1/409345237": "ISO 8637-1:2026-12",
+    "https://www.dinmedia.de/de/norm/iso-8637-2/409345177": "ISO 8637-2:2026-12",
+    "https://www.dinmedia.de/de/norm/iso-8637-3/409345226": "ISO 8637-3:2026-12",
     "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10555-5/409090254": "ISO/FDIS 10555-5:2026-12 - Entwurf",
+    "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-13404-1/409344379": "ISO/FDIS 13404-1:2026-12 - Entwurf",
+    "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-18369-1/409344225": "ISO/FDIS 18369-1:2026-12 - Entwurf",
+    "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-21063/409344449": "ISO/FDIS 21063:2026-12 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-21762/409090416": "ISO/FDIS 21762:2026-12 - Entwurf",
+    "https://www.dinmedia.de/de/vornorm-entwurf/iso-dts-24172/409344501": "ISO/DTS 24172:2026-12 - Entwurf",
     "https://www.dinmedia.de/de/norm/pd-iso-tr-22572/408589222": "PD ISO/TR 22572:2026-11-17",
     "https://www.dinmedia.de/de/norm/oenorm-en-iso-15747/409111677": "OENORM EN ISO 15747:2026-11-15",
     "https://www.dinmedia.de/de/norm/oenorm-en-18167/409106607": "OENORM EN 18167:2026-11-15",
@@ -11066,16 +11163,9 @@
     "https://www.dinmedia.de/de/norm/iso-10328/408061556": "ISO 10328:2026-11",
     "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-10524-3/409090617": "ISO/FDIS 10524-3:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-11040-5/408868996": "ISO/FDIS 11040-5:2026-11 - Entwurf",
-    "https://www.dinmedia.de/de/norm/iso-11117-amd-1/408061846": "ISO 11117 AMD 1:2026-11",
-    "https://www.dinmedia.de/de/norm-entwurf/iso-dis-15223-2/408868719": "ISO/DIS 15223-2:2026-11 - Entwurf",
-    "https://www.dinmedia.de/de/technische-regel/iso-tr-22572/408622436": "ISO/TR 22572:2026-11",
-    "https://www.dinmedia.de/de/vornorm/iso-ts-25198/408061904": "ISO/TS 25198:2026-11",
-    "https://www.dinmedia.de/de/technische-regel-entwurf/iso-dtr-26167/408060800": "ISO/DTR 26167:2026-11 - Entwurf",
-    "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-80601-2-56/408395075": "ISO/FDIS 80601-2-56:2026-11 - Entwurf",
-    "https://www.dinmedia.de/de/norm-entwurf/26-30574274-dc/408595616": "26/30574274 DC:2026-10-30 - Entwurf",
-    "https://www.dinmedia.de/de/norm/nf-en-iec-60601-2-28-a1/408221447": "NF EN IEC 60601-2-28/A1:2026-10-23"
+    "https://www.dinmedia.de/de/norm/iso-11117-amd-1/408061846": "ISO 11117 AMD 1:2026-11"
    },
-   "textHash": "a9hb53"
+   "textHash": "trqej2"
   }
  }
 }
