@@ -24,18 +24,6 @@
    "published": "2026-06-29T14:16:49.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
-  "ec-medical-devices::https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en#sec7": {
-   "id": "ec-medical-devices::https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en#sec7",
-   "source": "ec-medical-devices",
-   "sourceName": "EU-Kommission – Medical Devices",
-   "category": "EU",
-   "lang": "en",
-   "title": "New MDCG Position Paper: Management of SS(C)P in EUDAMED after mandatory use",
-   "link": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en#sec7",
-   "summary": "New MDCG Position Paper: Management of SS(C)P in EUDAMED after mandatory use",
-   "published": "2026-06-18T08:42:25.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
   "dg-sante::https://health.ec.europa.eu/study-supporting-monitoring-availability-medical-devices-eu-market_en": {
    "id": "dg-sante::https://health.ec.europa.eu/study-supporting-monitoring-availability-medical-devices-eu-market_en",
    "source": "dg-sante",
@@ -108,18 +96,6 @@
    "published": "2026-06-26T09:25:29.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
-  "dg-sante::https://health.ec.europa.eu/latest-updates/new-mdcg-position-paper-management-sscp-eudamed-after-mandatory-use-2026-06-18_en": {
-   "id": "dg-sante::https://health.ec.europa.eu/latest-updates/new-mdcg-position-paper-management-sscp-eudamed-after-mandatory-use-2026-06-18_en",
-   "source": "dg-sante",
-   "sourceName": "EU-Kommission – DG SANTE Newsroom",
-   "category": "EU",
-   "lang": "en",
-   "title": "Medical devices",
-   "link": "https://health.ec.europa.eu/latest-updates/new-mdcg-position-paper-management-sscp-eudamed-after-mandatory-use-2026-06-18_en",
-   "summary": "New MDCG Position Paper: Management of SS(C)P in EUDAMED after mandatory use",
-   "published": "2026-06-18T08:48:17.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
   "team-nb::https://www.team-nb.org/team-nb-2nd-eu-regulations-discussion-day-2026-november-6th/": {
    "id": "team-nb::https://www.team-nb.org/team-nb-2nd-eu-regulations-discussion-day-2026-november-6th/",
    "source": "team-nb",
@@ -178,18 +154,6 @@
    "link": "https://www.team-nb.org/esmint-led-european-multisociety-consensus-defines-clinical-evidence-standards-for-high-risk-endovascular-stroke-devices/",
    "summary": "Team-NB is pleased to inform you of the publication of the ESMINT-led European Multisociety Consensus paper including contribution of Team-NB experts to the stakeholder discussions. See more info in the press release: 20260619-ESMINT-PRESS RELEASE-Clinical Evidence Standards for High-Risk Endovascular Devices in Ischemic Stroke_CAT L’article ESMINT-led European Multisociety Consensus Defines Clini",
    "published": "2026-06-26T08:10:11.000Z",
-   "firstSeen": "2026-07-17T09:07:35.353Z"
-  },
-  "team-nb::https://www.team-nb.org/ivdr-technical-documentation-training-for-manufacturers-2/": {
-   "id": "team-nb::https://www.team-nb.org/ivdr-technical-documentation-training-for-manufacturers-2/",
-   "source": "team-nb",
-   "sourceName": "Team-NB (Benannte Stellen)",
-   "category": "EU",
-   "lang": "en",
-   "title": "IVDR Technical Documentation Training for Manufacturers",
-   "link": "https://www.team-nb.org/ivdr-technical-documentation-training-for-manufacturers-2/",
-   "summary": "TEAM-NB set up an IVDR technical documentation training for manufacturers on July 2nd , 2026. IVDR Technical Documentation Training for Manufacturers For registration, follow the link: ManufacturerTraining L’article IVDR Technical Documentation Training for Manufacturers est apparu en premier sur team-nb.",
-   "published": "2026-06-18T07:40:59.000Z",
    "firstSeen": "2026-07-17T09:07:35.353Z"
   },
   "bfarm-medizinprodukte::https://www.bfarm.de/SharedDocs/Risikoinformationen/Medizinprodukte/DE/Brustimplantate_ALCL_FDA.html": {
@@ -1054,15 +1018,6 @@
    "typeHint": "rechtsakt",
    "firstSeen": "2026-07-17T15:30:01.515Z"
   },
-  "federal-register-fda::https://www.federalregister.gov/documents/2026/06/18/2026-12235/advisory-committee-science-board-to-the-food-and-drug-administration-renewal": {
-   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/06/18/2026-12235/advisory-committee-science-board-to-the-food-and-drug-administration-renewal",
-   "source": "federal-register-fda",
-   "title": "Advisory Committee; Science Board to the Food and Drug Administration; Renewal",
-   "link": "https://www.federalregister.gov/documents/2026/06/18/2026-12235/advisory-committee-science-board-to-the-food-and-drug-administration-renewal",
-   "summary": "The Food and Drug Administration (FDA) is announcing the renewal of the Science Board to the Food and Drug Administration by the Commissioner of Food and Drugs (the Commissioner). The Commissioner has determined that it is in the public interest to renew the Science Board to the Food and Drug Administration for an additional 2 years beyond the charter expiration date. The new charter will be in ef",
-   "published": "2026-06-18",
-   "firstSeen": "2026-07-17T15:30:01.515Z"
-  },
   "medtech-dive::https://www.medtechdive.com/news/abbott-discloses-cyberattack-on-cancer-diagnostics-business/825529/": {
    "id": "medtech-dive::https://www.medtechdive.com/news/abbott-discloses-cyberattack-on-cancer-diagnostics-business/825529/",
    "source": "medtech-dive",
@@ -1376,15 +1331,6 @@
    "link": "https://www.bvmed.de/download/stellungnahme-mdr-revision?pk_campaign=src_RSS",
    "summary": "Der BVMed appelliert in seiner Stellungnahme an die europäischen Gesetzgeber, den vorgelegten MDR-Revisionsvorschlag zügig zu beraten und abzuschließen, damit die dringend erforderlichen Verbesserungen zeitnah wirksam werden können. Gleichzeitig sollten im weiteren Gesetzgebungsverfahren die noch offenen und kritischen Punkte adressiert und sachgerecht gelöst werden.",
    "published": "2026-07-15T05:46:36.000Z",
-   "firstSeen": "2026-07-19T15:27:10.268Z"
-  },
-  "bvmed-regulatorik::https://www.bvmed.de/themen/recht/bvmed-rechtssymposium-2026-am-nachmittag-mdr-digitalrecht-werberecht-und-vergaberecht-im-fokus?pk_campaign=src_RSS": {
-   "id": "bvmed-regulatorik::https://www.bvmed.de/themen/recht/bvmed-rechtssymposium-2026-am-nachmittag-mdr-digitalrecht-werberecht-und-vergaberecht-im-fokus?pk_campaign=src_RSS",
-   "source": "bvmed-regulatorik",
-   "title": "BVMed-Rechtssymposium 2026: MDR, Digitalrecht, Werberecht und Vergaberecht",
-   "link": "https://www.bvmed.de/themen/recht/bvmed-rechtssymposium-2026-am-nachmittag-mdr-digitalrecht-werberecht-und-vergaberecht-im-fokus?pk_campaign=src_RSS",
-   "summary": "Am Vormittag hatte sich das 21. BVMed-Symposium zum Medizinprodukterecht in Berlin mit dem Bericht aus dem Bundesgesundheitsministerium (BMG) und dem aktuellen Stand der MDR-Revision befasst. Nach der Mittagspause widmete sich das 21. BVMed-Symposium zum Medizinprodukterecht in Berlin gleich fünf großen Themenkomplexen: der Streitbeilegung unter der MDR, den rechtlichen Anforderungen an Medizinpro",
-   "published": "2026-06-18T08:30:28.000Z",
    "firstSeen": "2026-07-19T15:27:10.268Z"
   },
   "medical-design-outsourcing::https://www.medicaldesignandoutsourcing.com/why-microbot-medical-thinks-it-can-win-the-stroke-telesurgery-race/": {
@@ -10303,209 +10249,299 @@
    "summary": "The health technology business and its parent company have agreed on documents for shareholders to vote on in February.",
    "published": "2026-12-14T11:16:44.000Z",
    "firstSeen": "2026-12-14T21:21:20.395Z"
+  },
+  "harmonised-normen-watch::change::sn79av": {
+   "id": "harmonised-normen-watch::change::sn79av",
+   "source": "harmonised-normen-watch",
+   "title": "Seiteninhalt geändert: Harmonisierte Normen – Amtsblatt-Liste (Überwachung)",
+   "link": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/medical-devices_en",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-12-16T00:36:16.411Z",
+   "firstSeen": "2026-12-16T00:36:16.411Z"
+  },
+  "din-medizinprodukte-watch::change::a9hb53": {
+   "id": "din-medizinprodukte-watch::change::a9hb53",
+   "source": "din-medizinprodukte-watch",
+   "title": "Seiteninhalt geändert: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "link": "https://www.dinmedia.de/de/fachgebiete/medizinprodukte/search/1056424!search-fg?state=H4sIAAAAAAAAAF2RyW6DMBBA_8VnDgGSKOWWKlKVS4Sa3KoeBjMBF2PT8bgSjfLvRUpY3ON7s2iWm5DQsaxBZMZrHYkrSGQnsts9ElDYYzkGwPyiqpBOQ6oQM7_7glQTujMDexe6C1KrzNN5V0GBhyGrHftLT4SGDwRXHl1p5Z4W1JxoAZe-wwl7Y6DF-B8nC_4BHYc4RWvFLkfKoRoaxqtIKPmcXrdFdfbFF0p-I-u7scJK6TtgZQ3oIPDtkfpHLXmNDqfxHQLJ-tXapgVqQns0IZ8sY2guivWs7HwVx77scyBo3aiYoMRgqkePPSHMDx12zIFrkX2IAj3XWalMEme77Uu6227WwwJLnaw3ySpJ41R8RqIjW3rJ8wPuf_tdR39IAgAA&hitsPerPage=50&sort=AUSGABE%20desc",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-12-16T00:36:16.411Z",
+   "firstSeen": "2026-12-16T00:36:16.411Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/stakeholders-ask-fda-for-more-clarity-in-revised-hepatic-impairment-guidance.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/stakeholders-ask-fda-for-more-clarity-in-revised-hepatic-impairment-guidance.html",
+   "source": "raps-regulatory-focus",
+   "title": "Stakeholders ask FDA for more clarity in revised hepatic impairment guidance",
+   "link": "https://www.raps.org/resource/stakeholders-ask-fda-for-more-clarity-in-revised-hepatic-impairment-guidance.html",
+   "summary": "15 Dec 2026 Stakeholders ask FDA for more clarity in revised hepatic impairment guidance Drug industry stakeholders are asking the US Food and Drug Administration (FDA) to provide more clarity and detail in a revised guidance on assessing the impact of hepatic impairment (HI) on drug pharmacokinetics and pharmacodynamics (PK/PD).",
+   "published": "2026-12-15T12:00:00.000Z",
+   "firstSeen": "2026-12-16T00:36:16.411Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/fda-officials-discuss-efforts-to-boost-domestic-manufacturing.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/fda-officials-discuss-efforts-to-boost-domestic-manufacturing.html",
+   "source": "raps-regulatory-focus",
+   "title": "FDA officials discuss efforts to boost domestic manufacturing",
+   "link": "https://www.raps.org/resource/fda-officials-discuss-efforts-to-boost-domestic-manufacturing.html",
+   "summary": "15 Dec 2026 FDA officials discuss efforts to boost domestic manufacturing Officials from the US Food and Drug Administration (FDA) provided an update on several internal and external initiatives to promote domestic drug manufacturing on Tuesday.",
+   "published": "2026-12-15T12:00:00.000Z",
+   "firstSeen": "2026-12-16T00:36:16.411Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/ema-drafts-revised-3rs-guideline-to-include-nams.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/ema-drafts-revised-3rs-guideline-to-include-nams.html",
+   "source": "raps-regulatory-focus",
+   "title": "EMA drafts revised 3Rs guideline to include NAMs",
+   "link": "https://www.raps.org/resource/ema-drafts-revised-3rs-guideline-to-include-nams.html",
+   "summary": "14 Dec 2026 EMA drafts revised 3Rs guideline to include NAMs The European Medicines Agency (EMA) has issued a revised draft version of its decade-old guideline on the use of the 3Rs in medical product development, also known as replacement, reduction, and refinement. The revised document now includes considerations for using new approach methodologies (NAM) and reflects its updated experience with",
+   "published": "2026-12-14T12:00:00.000Z",
+   "firstSeen": "2026-12-16T00:36:16.411Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/fda-proposes-adding-melatonin-oxitriptan-to-the-503a-bulk-drug-list.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/fda-proposes-adding-melatonin-oxitriptan-to-the-503a-bulk-drug-list.html",
+   "source": "raps-regulatory-focus",
+   "title": "FDA proposes adding melatonin, oxitriptan to the 503A bulk drug list",
+   "link": "https://www.raps.org/resource/fda-proposes-adding-melatonin-oxitriptan-to-the-503a-bulk-drug-list.html",
+   "summary": "14 Dec 2026 FDA proposes adding melatonin, oxitriptan to the 503A bulk drug list The US Food and Drug Administration (FDA) proposed on Monday to add melatonin and oxitriptan to its 503A Bulks List for oral use while removing two substances from the list and declining to add another 17 substances to the list. If finalized, pharmacy compounders will be allowed to use melatonin and oxitriptan in thei",
+   "published": "2026-12-14T12:00:00.000Z",
+   "firstSeen": "2026-12-16T00:36:16.411Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/ada-backs-broader-use-of-cgms-in-new-guidelines/877375/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/ada-backs-broader-use-of-cgms-in-new-guidelines/877375/",
+   "source": "medtech-dive",
+   "title": "ADA backs broader use of CGMs in new guidelines",
+   "link": "https://www.medtechdive.com/news/ada-backs-broader-use-of-cgms-in-new-guidelines/877375/",
+   "summary": "The American Diabetes Association strengthened recommendations around CGM use for people with diabetes who don’t take insulin.",
+   "published": "2026-12-15T15:54:29.000Z",
+   "firstSeen": "2026-12-16T00:36:16.411Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/medtech-ma-to-rise-in-2027-as-portfolio-reviews-accelerate-pwc/877333/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/medtech-ma-to-rise-in-2027-as-portfolio-reviews-accelerate-pwc/877333/",
+   "source": "medtech-dive",
+   "title": "Medtech M&A to rise in 2027 as portfolio reviews accelerate: PwC",
+   "link": "https://www.medtechdive.com/news/medtech-ma-to-rise-in-2027-as-portfolio-reviews-accelerate-pwc/877333/",
+   "summary": "PwC expects strategic buyers to move early to secure scarce, disruptive technologies, inking some deals well before the seller has reached commercial scale.",
+   "published": "2026-12-15T09:59:31.000Z",
+   "firstSeen": "2026-12-16T00:36:16.411Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/jjs-tim-schmid-to-step-down-as-chair-of-medtech/877296/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/jjs-tim-schmid-to-step-down-as-chair-of-medtech/877296/",
+   "source": "medtech-dive",
+   "title": "J&J’s Tim Schmid to step down as chair of medtech",
+   "link": "https://www.medtechdive.com/news/jjs-tim-schmid-to-step-down-as-chair-of-medtech/877296/",
+   "summary": "Schmid’s retirement caps a 30-year career at J&J, where he led plans to separate the orthopedics business and guided the Ottava surgical robot to FDA authorization.",
+   "published": "2026-12-14T20:59:23.000Z",
+   "firstSeen": "2026-12-16T00:36:16.411Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/medtronic-completes-contego-medical-tuck-in/877240/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/medtronic-completes-contego-medical-tuck-in/877240/",
+   "source": "medtech-dive",
+   "title": "Medtronic completes Contego Medical tuck-in",
+   "link": "https://www.medtechdive.com/news/medtronic-completes-contego-medical-tuck-in/877240/",
+   "summary": "The $380 million deal expands Medtronic’s portfolio of treatments for carotid artery disease and is the latest in a series of investments aimed at strengthening core business lines.",
+   "published": "2026-12-14T16:34:29.000Z",
+   "firstSeen": "2026-12-16T00:36:16.411Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": null,
    "lastError": null,
-   "fetched": 11
+   "fetched": 14
   },
   "team-nb": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-14T21:21:20.395Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
    "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
-   "lastError": "Request timed out after 20000ms",
+   "lastError": "Status code 403",
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
    "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": "Status code 403",
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-09T18:11:23.379Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-14T21:21:20.395Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-10-20T09:32:51.882Z",
    "lastError": null,
    "fetched": 16
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
-   "lastNew": "2026-12-13T19:20:38.342Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastNew": "2026-12-16T00:36:16.411Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
-   "lastNew": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastNew": "2026-12-16T00:36:16.411Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-03T04:04:43.733Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 235
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
-   "lastNew": "2026-11-11T11:59:48.716Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastNew": "2026-12-16T00:36:16.411Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
    "lastNew": "2026-12-13T19:20:38.342Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-14T21:21:20.395Z",
-   "lastOk": "2026-12-14T21:21:20.395Z",
-   "lastNew": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-16T00:36:16.411Z",
+   "lastOk": "2026-12-16T00:36:16.411Z",
+   "lastNew": "2026-12-16T00:36:16.411Z",
    "lastError": null,
    "fetched": 52
   }
@@ -10794,9 +10830,9 @@
     "https://single-market-economy.ec.europa.eu/industry_en": "Industry",
     "https://single-market-economy.ec.europa.eu/industry/advanced-manufacturing_en": "Advanced Manufacturing",
     "https://single-market-economy.ec.europa.eu/industry/strategy_en": "European industrial strategy",
+    "https://single-market-economy.ec.europa.eu/industry/sustainability_en": "Sustainability",
     "https://single-market-economy.ec.europa.eu/industry/cluster-policy_en": "Cluster policy",
     "https://single-market-economy.ec.europa.eu/industry/industrial-alliances_en": "Industrial alliances",
-    "https://single-market-economy.ec.europa.eu/industry/sustainability_en": "Sustainability",
     "https://single-market-economy.ec.europa.eu/industry/transition-pathways_en": "Transition pathways",
     "https://single-market-economy.ec.europa.eu/industry/international-activities_en": "International activities",
     "https://single-market-economy.ec.europa.eu/smes_en": "Entrepreneurship and SMEs",
@@ -10880,7 +10916,7 @@
     "https://commission.europa.eu/legal-notice_en": "Legal notice",
     "https://single-market-economy.ec.europa.eu/accessibility-statement_en": "Accessibility"
    },
-   "textHash": "1xx3le5"
+   "textHash": "sn79av"
   },
   "zlg-watch": {
    "links": {
@@ -11039,7 +11075,7 @@
     "https://www.dinmedia.de/de/norm-entwurf/26-30574274-dc/408595616": "26/30574274 DC:2026-10-30 - Entwurf",
     "https://www.dinmedia.de/de/norm/nf-en-iec-60601-2-28-a1/408221447": "NF EN IEC 60601-2-28/A1:2026-10-23"
    },
-   "textHash": "xpv1r6"
+   "textHash": "a9hb53"
   }
  }
 }
