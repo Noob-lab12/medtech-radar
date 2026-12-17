@@ -10429,209 +10429,319 @@
    "summary": "Der Trilog zur Reform der EU-Medizinprodukte-Verordnung (MDR) kann starten. Der BVMed begrüßt das Votum des Europäischen Parlaments zur MDR-Weiterentwicklung. „Das ist ein starkes Signal zur Entbürokratisierung und Verbesserung des regulatorischen Rahmens der MedTech-Branche nur ein Jahr nach Vorlage des Kommissionsvorschlags“, so BVMed-Regulatory-Experte Christopher Kipp.",
    "published": "2026-12-16T09:00:00.000Z",
    "firstSeen": "2026-12-16T15:31:19.534Z"
+  },
+  "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/972268": {
+   "id": "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/972268",
+   "source": "eu-ai-office",
+   "title": "France: Bouygues Telecom and Ericsson complete first live trial of artificial intelligence-based radio scheduling on commercial 5G",
+   "link": "https://ec.europa.eu/newsroom/dae/redirection/item/972268",
+   "summary": "A live 5G trial near Paris using artificial intelligence (AI) for radio scheduling reported double-digit throughput and spectral efficiency gains.",
+   "published": "2026-12-03T11:17:00.000Z",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/972343": {
+   "id": "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/972343",
+   "source": "eu-ai-office",
+   "title": "Republic of Korea: Nvidia to equip open research hub for artificial intelligence in radio access networks at Yonsei University",
+   "link": "https://ec.europa.eu/newsroom/dae/redirection/item/972343",
+   "summary": "Nvidia signed a non-binding deal to equip an open research hub for artificial intelligence (AI) in radio access networks (RANs) at Yonsei University.",
+   "published": "2026-12-08T11:17:00.000Z",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/971819": {
+   "id": "eu-ai-office::https://ec.europa.eu/newsroom/dae/redirection/item/971819",
+   "source": "eu-ai-office",
+   "title": "EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement",
+   "link": "https://ec.europa.eu/newsroom/dae/redirection/item/971819",
+   "summary": "The Scientific Panel of Independent Experts in the field of Artificial Intelligence has adopted its opinion on AI RD Automation and Recursive Self-Improvement.",
+   "published": "2026-12-17T08:21:00.000Z",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "din-medizinprodukte-watch::change::1qy026": {
+   "id": "din-medizinprodukte-watch::change::1qy026",
+   "source": "din-medizinprodukte-watch",
+   "title": "Seiteninhalt geändert: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "link": "https://www.dinmedia.de/de/fachgebiete/medizinprodukte/search/1056424!search-fg?state=H4sIAAAAAAAAAF2RyW6DMBBA_8VnDgGSKOWWKlKVS4Sa3KoeBjMBF2PT8bgSjfLvRUpY3ON7s2iWm5DQsaxBZMZrHYkrSGQnsts9ElDYYzkGwPyiqpBOQ6oQM7_7glQTujMDexe6C1KrzNN5V0GBhyGrHftLT4SGDwRXHl1p5Z4W1JxoAZe-wwl7Y6DF-B8nC_4BHYc4RWvFLkfKoRoaxqtIKPmcXrdFdfbFF0p-I-u7scJK6TtgZQ3oIPDtkfpHLXmNDqfxHQLJ-tXapgVqQns0IZ8sY2guivWs7HwVx77scyBo3aiYoMRgqkePPSHMDx12zIFrkX2IAj3XWalMEme77Uu6227WwwJLnaw3ySpJ41R8RqIjW3rJ8wPuf_tdR39IAgAA&hitsPerPage=50&sort=AUSGABE%20desc",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-12-17T11:09:03.061Z",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/17/2026-25725/medical-devices-exemptions-from-premarket-notification-class-i-devices": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/17/2026-25725/medical-devices-exemptions-from-premarket-notification-class-i-devices",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Exemptions From Premarket Notification: Class I Devices",
+   "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25725/medical-devices-exemptions-from-premarket-notification-class-i-devices",
+   "summary": "The Food and Drug Administration (FDA) is publishing a notice setting forth its determination that certain class I devices no longer require premarket notification, subject to certain limitations. FDA is publishing this notice in accordance with procedures established by the 21st Century Cures Act. The class I devices identified in this notice are now exempt from premarket notification requirement",
+   "published": "2026-12-17",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/17/2026-25665/medical-devices-exemptions-from-premarket-notification-class-ii-devices": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/17/2026-25665/medical-devices-exemptions-from-premarket-notification-class-ii-devices",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Exemptions From Premarket Notification: Class II Devices",
+   "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25665/medical-devices-exemptions-from-premarket-notification-class-ii-devices",
+   "summary": "The Food and Drug Administration (FDA) is publishing a notice setting forth its final determination to exempt a list of class II devices published in a February 6, 2026, Federal Register notice from premarket notification requirements, subject to certain limitations. These exemptions from premarket notification requirements, subject to certain limitations, are immediately in effect for such device",
+   "published": "2026-12-17",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
+   "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
+   "summary": "The Food and Drug Administration (FDA) is classifying the integrated continuous glucose monitoring system with sensor containing dexamethasone (or one of its ester forms) into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the integrated continuous glucose monitoring system",
+   "published": "2026-12-17",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "federal-register-fda::https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer": {
+   "id": "federal-register-fda::https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer",
+   "source": "federal-register-fda",
+   "title": "Medical Devices; Dental Devices; Classification of the Dental Image Analyzer",
+   "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer",
+   "summary": "The Food and Drug Administration (FDA) is classifying the dental image analyzer into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the dental image analyzer. We are taking this action because we have determined that classifying the device into class II will provide a reaso",
+   "published": "2026-12-17",
+   "typeHint": "rechtsakt",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "pmda-top::https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html": {
+   "id": "pmda-top::https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html",
+   "source": "pmda-top",
+   "title": "[ANZEN]Notifications on Self-Inspection（In Vitro Diagnostics）: Self-inspection etc. of Package Inserts of Digoxin Test Kits, etc.posted",
+   "link": "https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html",
+   "summary": "",
+   "published": "2026-12-17T03:00:00.000Z",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/medtronic-to-boost-investment-in-ma/886056/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/medtronic-to-boost-investment-in-ma/886056/",
+   "source": "medtech-dive",
+   "title": "Medtronic to boost investment in M&A",
+   "link": "https://www.medtechdive.com/news/medtronic-to-boost-investment-in-ma/886056/",
+   "summary": "As it increases spending on acquisitions and venture investments, Medtronic is targeting technologies that are already generating revenue or nearing commercialization, CEO Geoff Martha said.",
+   "published": "2026-12-16T16:40:50.000Z",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+   "source": "medtech-dive",
+   "title": "Grail’s multi-cancer blood test lands FDA approval",
+   "link": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+   "summary": "Approval of the test, which aims to improve early detection of cancer, is a landmark moment for cancer screening, the FDA said.",
+   "published": "2026-12-16T16:12:40.000Z",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/spons/designing-out-waste-practical-paths-to-ppwr-packaging-minimization-in-medi/885994/": {
+   "id": "medtech-dive::https://www.medtechdive.com/spons/designing-out-waste-practical-paths-to-ppwr-packaging-minimization-in-medi/885994/",
+   "source": "medtech-dive",
+   "title": "Designing out waste: Practical paths to PPWR packaging minimization in medical packaging",
+   "link": "https://www.medtechdive.com/spons/designing-out-waste-practical-paths-to-ppwr-packaging-minimization-in-medi/885994/",
+   "summary": "Explore how medical packaging redesign can reduce material use, improve efficiency and prepare for PPWR.",
+   "published": "2026-12-14T10:00:00.000Z",
+   "firstSeen": "2026-12-17T11:09:03.061Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 15
   },
   "team-nb": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-14T21:21:20.395Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
    "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
    "lastError": "read ECONNRESET",
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
    "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": "Status code 403",
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
-   "lastNew": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastNew": "2026-12-17T11:09:03.061Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-14T21:21:20.395Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
-   "lastNew": "2026-10-20T09:32:51.882Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastNew": "2026-12-17T11:09:03.061Z",
    "lastError": null,
-   "fetched": 16
+   "fetched": 17
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-16T00:36:16.411Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
-   "lastNew": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastNew": "2026-12-17T11:09:03.061Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-16T15:31:19.534Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
-   "lastNew": "2026-12-03T04:04:43.733Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastNew": "2026-12-17T11:09:03.061Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-16T15:31:19.534Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 235
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-16T00:36:16.411Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
    "lastNew": "2026-12-13T19:20:38.342Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-16T15:31:19.534Z",
-   "lastOk": "2026-12-16T15:31:19.534Z",
-   "lastNew": "2026-12-16T15:31:19.534Z",
+   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastNew": "2026-12-17T11:09:03.061Z",
    "lastError": null,
    "fetched": 52
   }
@@ -11165,7 +11275,7 @@
     "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-11040-5/408868996": "ISO/FDIS 11040-5:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm/iso-11117-amd-1/408061846": "ISO 11117 AMD 1:2026-11"
    },
-   "textHash": "trqej2"
+   "textHash": "1qy026"
   }
  }
 }
