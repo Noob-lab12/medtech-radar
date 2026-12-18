@@ -10539,209 +10539,290 @@
    "summary": "Explore how medical packaging redesign can reduce material use, improve efficiency and prepare for PPWR.",
    "published": "2026-12-14T10:00:00.000Z",
    "firstSeen": "2026-12-17T11:09:03.061Z"
+  },
+  "eurlex-oj::https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2742": {
+   "id": "eurlex-oj::https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2742",
+   "source": "eurlex-oj",
+   "title": "CELEX:32026D2742: Commission Implementing Decision (EU) 2026/2742 of 14 December 2026 on the authorisation to place certain medical devices manufactured by Andocor NV on the Union market in accordance with Regulation (EU) 2017/745 of the European Parliament and of the Council",
+   "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2742",
+   "summary": "",
+   "published": "2026-12-17T23:00:00.000Z",
+   "firstSeen": "2026-12-18T10:41:57.535Z"
+  },
+  "din-medizinprodukte-watch::change::54j27a": {
+   "id": "din-medizinprodukte-watch::change::54j27a",
+   "source": "din-medizinprodukte-watch",
+   "title": "Seiteninhalt geändert: DIN Media – Normen Medizinprodukte (Überwachung)",
+   "link": "https://www.dinmedia.de/de/fachgebiete/medizinprodukte/search/1056424!search-fg?state=H4sIAAAAAAAAAF2RyW6DMBBA_8VnDgGSKOWWKlKVS4Sa3KoeBjMBF2PT8bgSjfLvRUpY3ON7s2iWm5DQsaxBZMZrHYkrSGQnsts9ElDYYzkGwPyiqpBOQ6oQM7_7glQTujMDexe6C1KrzNN5V0GBhyGrHftLT4SGDwRXHl1p5Z4W1JxoAZe-wwl7Y6DF-B8nC_4BHYc4RWvFLkfKoRoaxqtIKPmcXrdFdfbFF0p-I-u7scJK6TtgZQ3oIPDtkfpHLXmNDqfxHQLJ-tXapgVqQns0IZ8sY2guivWs7HwVx77scyBo3aiYoMRgqkePPSHMDx12zIFrkX2IAj3XWalMEme77Uu6227WwwJLnaw3ySpJ41R8RqIjW3rJ8wPuf_tdR39IAgAA&hitsPerPage=50&sort=AUSGABE%20desc",
+   "summary": "Der Text der überwachten Seite hat sich geändert (ohne neue Links).",
+   "published": "2026-12-18T10:41:57.535Z",
+   "firstSeen": "2026-12-18T10:41:57.535Z"
+  },
+  "mhra-news::https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season": {
+   "id": "mhra-news::https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+   "source": "mhra-news",
+   "title": "Eat, drink and be wary: stay safe this festive season",
+   "link": "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+   "summary": "The Medicines and Healthcare products Regulatory Agency (MHRA) shares festive food and drink safety advice for people who take medicines or use medical devices.",
+   "published": "2026-12-18T09:30:07.000Z",
+   "firstSeen": "2026-12-18T10:41:57.535Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/fda-issues-wide-ranging-draft-guidance-on-drug-stability-testing-labeling.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/fda-issues-wide-ranging-draft-guidance-on-drug-stability-testing-labeling.html",
+   "source": "raps-regulatory-focus",
+   "title": "FDA issues wide-ranging draft guidance on drug stability testing, labeling",
+   "link": "https://www.raps.org/resource/fda-issues-wide-ranging-draft-guidance-on-drug-stability-testing-labeling.html",
+   "summary": "17 Dec 2026 FDA issues wide-ranging draft guidance on drug stability testing, labeling The US Food and Drug Administration (FDA) on Wednesday released a draft guidance on stability testing for drug products and drug substances. The guidance is broader in scope than the previous version and includes a section on labeling statements.",
+   "published": "2026-12-17T12:00:00.000Z",
+   "firstSeen": "2026-12-18T10:41:57.535Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/fda-cites-otc-drug-beauty-device-firms-for-cgmp-issues-unauthorized-marketing.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/fda-cites-otc-drug-beauty-device-firms-for-cgmp-issues-unauthorized-marketing.html",
+   "source": "raps-regulatory-focus",
+   "title": "FDA cites OTC drug, beauty device firms for CGMP issues, unauthorized marketing",
+   "link": "https://www.raps.org/resource/fda-cites-otc-drug-beauty-device-firms-for-cgmp-issues-unauthorized-marketing.html",
+   "summary": "17 Dec 2026 FDA cites OTC drug, beauty device firms for CGMP issues, unauthorized marketing The US Food and Drug Administration (FDA) has cited an over-the-counter (OTC) drugmaker for failing to comply with current good manufacturing practice (CGMP) requirements, including the responsible handling of potential antimicrobial contamination. In addition to CGMP violations, the agency cited a device m",
+   "published": "2026-12-17T12:00:00.000Z",
+   "firstSeen": "2026-12-18T10:41:57.535Z"
+  },
+  "raps-regulatory-focus::https://www.raps.org/resource/ich-issues-draft-guidelines-on-nonclinical-safety-of-oligonucleotides-new-pdes-for-residual-solvents.html": {
+   "id": "raps-regulatory-focus::https://www.raps.org/resource/ich-issues-draft-guidelines-on-nonclinical-safety-of-oligonucleotides-new-pdes-for-residual-solvents.html",
+   "source": "raps-regulatory-focus",
+   "title": "ICH issues draft guidelines on nonclinical safety of oligonucleotides, new PDEs for residual solvents",
+   "link": "https://www.raps.org/resource/ich-issues-draft-guidelines-on-nonclinical-safety-of-oligonucleotides-new-pdes-for-residual-solvents.html",
+   "summary": "17 Dec 2026 ICH issues draft guidelines on nonclinical safety of oligonucleotides, new PDEs for residual solvents The International Council for Harmonization (ICH) on Tuesday released a draft guideline on assessing the nonclinical safety of oligonucleotide-based therapies (ONTs), as well as an updated Q3C(R10) revising the permitted daily exposure (PDE) levels for three residual solvents: dichloro",
+   "published": "2026-12-17T12:00:00.000Z",
+   "firstSeen": "2026-12-18T10:41:57.535Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/edwards-recalls-ecliptis-left-atrial-appendage-device/886184/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/edwards-recalls-ecliptis-left-atrial-appendage-device/886184/",
+   "source": "medtech-dive",
+   "title": "Edwards recalls Ecliptis left atrial appendage device",
+   "link": "https://www.medtechdive.com/news/edwards-recalls-ecliptis-left-atrial-appendage-device/886184/",
+   "summary": "Following FDA clearance of the LAA exclusion device in June, Edwards told customers in November to stop using Ecliptis due to a clip detachment issue.",
+   "published": "2026-12-17T16:40:56.000Z",
+   "firstSeen": "2026-12-18T10:41:57.535Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/",
+   "source": "medtech-dive",
+   "title": "Medtronic invests in IVL firm Spectrumedics",
+   "link": "https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/",
+   "summary": "The agreement gives Medtronic rights to distribute Spectrumedics’ intravascular lithotripsy device internationally and includes an option to acquire the startup.",
+   "published": "2026-12-17T16:29:24.000Z",
+   "firstSeen": "2026-12-18T10:41:57.535Z"
+  },
+  "medtech-dive::https://www.medtechdive.com/news/bd-hires-karim-mansour-as-president-of-europe/886132/": {
+   "id": "medtech-dive::https://www.medtechdive.com/news/bd-hires-karim-mansour-as-president-of-europe/886132/",
+   "source": "medtech-dive",
+   "title": "BD hires Karim Mansour as president of Europe",
+   "link": "https://www.medtechdive.com/news/bd-hires-karim-mansour-as-president-of-europe/886132/",
+   "summary": "The appointment puts the veteran of 3M and Solventum in charge of a region that BD sees as a significant growth opportunity.",
+   "published": "2026-12-17T07:45:59.000Z",
+   "firstSeen": "2026-12-18T10:41:57.535Z"
   }
  },
  "sourceStatus": {
   "ec-medical-devices": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 30
   },
   "eurlex-oj": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
-   "lastNew": "2026-11-11T11:59:48.716Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
+   "lastNew": "2026-12-18T10:41:57.535Z",
    "lastError": null,
    "fetched": 100
   },
   "ec-harmonised-standards": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-11-11T11:59:48.716Z",
    "lastError": null,
    "fetched": 8
   },
   "dg-sante": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-08T15:45:37.133Z",
    "lastError": null,
    "fetched": 100
   },
   "ema-news": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": null,
    "lastError": null,
-   "fetched": 15
+   "fetched": 14
   },
   "team-nb": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-14T21:21:20.395Z",
    "lastError": null,
    "fetched": 10
   },
   "bfarm-medizinprodukte": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
    "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-09-27T10:07:16.559Z",
-   "lastError": "read ECONNRESET",
+   "lastError": "Status code 403",
    "fetched": 20
   },
   "bfarm-presse": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
    "lastOk": "2026-12-13T19:20:38.342Z",
    "lastNew": "2026-10-31T10:29:50.530Z",
    "lastError": "Status code 403",
    "fetched": 20
   },
   "federal-register-fda": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-17T11:09:03.061Z",
    "lastError": null,
    "fetched": 25
   },
   "mhra-news": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
-   "lastNew": "2026-12-14T21:21:20.395Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
+   "lastNew": "2026-12-18T10:41:57.535Z",
    "lastError": null,
    "fetched": 20
   },
   "swissmedic-new": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-09-18T09:06:16.902Z",
    "lastError": null,
    "fetched": 15
   },
   "pmda-top": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-17T11:09:03.061Z",
    "lastError": null,
-   "fetched": 17
+   "fetched": 19
   },
   "anvisa-noticias": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
    "lastOk": "2026-08-04T12:20:06.880Z",
    "lastNew": null,
    "lastError": "Status code 404",
    "fetched": 15
   },
   "imdrf-documents": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "imdrf-news": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
    "lastOk": null,
    "lastNew": null,
    "lastError": "Request timed out after 20000ms",
    "fetched": null
   },
   "raps-regulatory-focus": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
-   "lastNew": "2026-12-16T00:36:16.411Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
+   "lastNew": "2026-12-18T10:41:57.535Z",
    "lastError": null,
    "fetched": 10
   },
   "johner-blog": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-04T05:26:12.424Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-dive": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
-   "lastNew": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
+   "lastNew": "2026-12-18T10:41:57.535Z",
    "lastError": null,
    "fetched": 10
   },
   "medtech-europe": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-16T15:31:19.534Z",
    "lastError": null,
    "fetched": 10
   },
   "eu-ai-office": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-17T11:09:03.061Z",
    "lastError": null,
    "fetched": 100
   },
   "bvmed-regulatorik": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-16T15:31:19.534Z",
    "lastError": null,
    "fetched": 30
   },
   "who-news": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": null,
    "lastError": null,
    "fetched": 83
   },
   "medical-design-outsourcing": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-09-19T08:53:36.199Z",
    "lastError": null,
    "fetched": 25
   },
   "mdcg-guidance-watch": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-07T15:55:56.952Z",
    "lastError": null,
    "fetched": 235
   },
   "harmonised-normen-watch": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-16T00:36:16.411Z",
    "lastError": null,
    "fetched": 126
   },
   "zlg-watch": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-09-30T10:37:02.790Z",
    "lastError": null,
    "fetched": 24
   },
   "iso-tc210-watch": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
    "lastOk": "2026-07-26T10:24:27.165Z",
    "lastNew": "2026-07-26T10:24:27.165Z",
    "lastError": "Status code 403",
    "fetched": 35
   },
   "emergo-news-watch": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
    "lastNew": "2026-12-13T19:20:38.342Z",
    "lastError": null,
    "fetched": 28
   },
   "din-medizinprodukte-watch": {
-   "lastAttempt": "2026-12-17T11:09:03.061Z",
-   "lastOk": "2026-12-17T11:09:03.061Z",
-   "lastNew": "2026-12-17T11:09:03.061Z",
+   "lastAttempt": "2026-12-18T10:41:57.535Z",
+   "lastOk": "2026-12-18T10:41:57.535Z",
+   "lastNew": "2026-12-18T10:41:57.535Z",
    "lastError": null,
    "fetched": 52
   }
@@ -11275,7 +11356,7 @@
     "https://www.dinmedia.de/de/norm-entwurf/iso-fdis-11040-5/408868996": "ISO/FDIS 11040-5:2026-11 - Entwurf",
     "https://www.dinmedia.de/de/norm/iso-11117-amd-1/408061846": "ISO 11117 AMD 1:2026-11"
    },
-   "textHash": "1qy026"
+   "textHash": "54j27a"
   }
  }
 }
